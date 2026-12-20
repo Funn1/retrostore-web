@@ -8,7 +8,7 @@
     "desc": "",
     "icon": "icons/com.rovio.BadPiggies.png",
     "screenshots": [],
-    "debUrl": "https://drive.google.com/file/d/1k0ETXlWEOeChzjC25LsKTSFbPuhMgi4V/view?usp=drive_link"
+    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Bad.Piggies.ipa"
   },
   {
     "name": "Jetpack",
@@ -19,7 +19,7 @@
     "desc": "",
     "icon": "icons/com.halfbrick.jetpack.png",
     "screenshots": [],
-    "debUrl": "https://drive.google.com/file/d/1nPJWmAzGddPFIbcKD7Pjpo9xzOQcjxQ-/view?usp=drive_link"
+    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Jetpack.ipa"
   },
   {
     "name": "Temple Run 2",
@@ -30,7 +30,7 @@
     "desc": "",
     "icon": "icons/com.imangi.templerun2.png",
     "screenshots": [],
-    "debUrl": "https://drive.google.com/file/d/1tl9-oDYuPlApEb1g8144ubivKlX3zsLV/view?usp=drive_link"
+    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Temple.Run.2.ipa"
   },
   {
     "name": "Hill Climb",
@@ -41,7 +41,7 @@
     "desc": "",
     "icon": "icons/com.fingersoft.hillclimbracing.png",
     "screenshots": [],
-    "debUrl": "https://drive.google.com/file/d/13ujnvvdNmORZzunKOXEsgIplS2pk5toF/view?usp=drive_link"
+    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Hill.Climb.ipa"
   },
   {
     "name": "Yozora",
@@ -52,7 +52,7 @@
     "desc": "",
     "icon": "icons/com.sqmrak.yozora.png",
     "screenshots": [],
-    "debUrl": "https://drive.google.com/file/d/1urIJM6obJRKqRPD5zTBi7g_ZB8dGR1PP/view?usp=drive_link"
+    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Yozora.ipa"
   },
   {
     "name": "Shiro",
@@ -74,7 +74,7 @@
     "desc": "",
     "icon": "icons/com.sqmrak.exteria.png",
     "screenshots": [],
-    "debUrl": "https://drive.google.com/file/d/1EW11p7X8Pt1LR1fESnsCWcsvqttqav38/view?usp=drive_link"
+    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Exteria.ipa"
   },
   {
     "name": "Shapka",
@@ -85,7 +85,7 @@
     "desc": "",
     "icon": "icons/com.pageflip.shapka.png",
     "screenshots": [],
-    "debUrl": "https://drive.google.com/file/d/1WE3Pp1fCAvVoKdMlKkmMJbWbmpzzBdvL/view?usp=drive_link"
+    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Shapka.ipa"
   },
   {
     "name": "Weeabu",
@@ -96,6 +96,6 @@
     "desc": "",
     "icon": "icons/ru.sqmrak.weeabu.png",
     "screenshots": [],
-    "debUrl": "https://drive.google.com/file/d/1l2fL2j-M3rO3sIWCLpjIPDDlZ6sANqOZ/view?usp=drive_link"
+    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Weeabu.ipa"
   }
 ]
