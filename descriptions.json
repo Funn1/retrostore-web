@@ -1,0 +1,56 @@
+{
+  "com.rovio.BadPiggies": {
+    "desc": "Игровой проект от компании Rovio, представляющий собой головоломку-платформер, где игрокам предстоит конструировать транспортные средства из различных частей и доставлять поросят до яиц, преодолевая препятствия и собирая дополнительные уровни.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1VXzcnc7YOTZGUvx54nPhJgo5yxDADlaJ&export=download&confirm=t"
+  },
+  "com.halfbrick.jetpack": {
+    "desc": "От создателей Fruit Ninja — безумный бесконечный раннер, где вы присоединяетесь к Барри Стейкфризу в погоне за учеными по лаборатории на реактивных ранцах, гигантских мехах и других сумасшедших транспортных средствах.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1qWyuoSpdywj443JohkaEUrzgxAARO4Qd&export=download&confirm=t",
+    "author": "Halfbrick Studios"
+  },
+  "com.imangi.templerun2": {
+    "desc": "Экшен-игра с элементами приключений, где игрок управляет персонажем, спасающимся от преследования через головокружительные тропические джунгли, опасные скалы, вулканические пейзажи и заснеженные горы.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1SlNaEC1tN3zMredUbEnjuipwE0KaO-Nz&export=download&confirm=t"
+  },
+  "com.fingersoft.hillclimbracing": {
+    "desc": "Попробуйте классическую игру Hill Climb Racing с физической моделью, где вы управляете амбициозным гонщиком Биллом, стремящимся покорить опасные трассы Каньона Восхождения и лунные холмы.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1E_ZC6MP9JF4iuXGlqXoyT7VLZIQ4AYg3&export=download&confirm=t"
+  },
+  "com.miniclip.istunt2hd": {
+    "desc": "iStunt 2 HD — спортивная игра-симулятор, предлагающая виртуальное катание на сноуборде по живописным трассам с крутыми виражами и препятствиями.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1Y0k4VjPLRNGCz3mmyskcZTOMTf_xYR7N&export=download&confirm=t"
+  },
+  "org.legacyios.balatro": {
+    "desc": "Balatro Mobile — это гипнотическая карточная игра, сочетающая покер и солитёр с неожиданными twists! Ваша цель — побеждать Boss Blinds, собирая сильные комбинации, а 150+ уникальных джокеров помогут создавать безумные комбо.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=16nu0p1QOQvtuL3qZL1_hqrVN2E93dUxg&export=download&confirm=t"
+  },
+  "com.sqmrak.yozora": {
+    "desc": "Современный веб-браузер на iPhone",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1rnLm_ikb_MBPLyypdVpauOl7JQNvDiKp&export=download&confirm=t"
+  },
+  "com.shiro.app": {},
+  "com.sqmrak.exteria": {
+    "desc": "Telegram",
+    "debUrl": "https://drive.usercontent.google.com/download?id=19zUWCPMQ8LTirkWxK6i7uWhTlVOmG65H&export=download&confirm=t"
+  },
+  "com.pageflip.shapka": {
+    "desc": "Клиент 4pda",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1yrC1dDzYpjcIfIcTqgaAxeJMUXJA-nFS&export=download&confirm=t"
+  },
+  "ru.sqmrak.weeabu": {
+    "desc": "Пикабу клиент",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1WBQOCV5Q95qLQL6MBaQXxBb4N3v8sOtT&export=download&confirm=t"
+  },
+  "com.adobe.Adobe-Reader": {
+    "desc": "Самая популярная программа для просмотра документов электронного формата PDF",
+    "debUrl": "https://drive.usercontent.google.com/download?id=17XOSnJx-70UTpFXWi1hSCsQRoJEle-x6&export=download&confirm=t"
+  },
+  "com.readdle.ReaddleDocsIPad": {
+    "desc": "Documents от компании Readdle — универсальное мобильное приложение для работы с файлами на устройствах iPhone и iPad.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1ebcT4uzyJJcOWjoD6NFExZRaBFLx0lWF&export=download&confirm=t"
+  },
+  "com.foxitcorporation.reader": {
+    "desc": "Foxit PDF Editor – это универсальный мобильный редактор PDF, который позволяет просматривать, редактировать и аннотировать PDF-файлы на устройствах iOS в любое время и в любом месте.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1UamtSuXp4_CNJpG4gBvSPzL55Ppe8XPh&export=download&confirm=t"
+  }
+}
