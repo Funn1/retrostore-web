@@ -1,1 +1,7 @@
 ipa/
+debs/
+apps.json.bak
+apps.json.tmp
+descriptions.json.tmp
+__pycache__/
+

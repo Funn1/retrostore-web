@@ -5,10 +5,10 @@
     "version": "1.7.0",
     "size": "60.7 МБ",
     "category": "Аркады",
-    "desc": "",
+    "desc": "Игровой проект от компании Rovio, представляющий собой головоломку-платформер, где игрокам предстоит конструировать транспортные средства из различных частей и доставлять поросят до яиц, преодолевая препятствия и собирая дополнительные уровни.",
     "icon": "icons/com.rovio.BadPiggies.png",
     "screenshots": [],
-    "debUrl": "https://drive.usercontent.google.com/download?id=1k0ETXlWEOeChzjC25LsKTSFbPuhMgi4V&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1VXzcnc7YOTZGUvx54nPhJgo5yxDADlaJ&export=download&confirm=t"
   },
   {
     "name": "Jetpack",
@@ -16,10 +16,10 @@
     "version": "1.5.2",
     "size": "36.8 МБ",
     "category": "Аркады",
-    "desc": "",
+    "desc": "От создателей Fruit Ninja — безумный бесконечный раннер, где вы присоединяетесь к Барри Стейкфризу в погоне за учеными по лаборатории на реактивных ранцах, гигантских мехах и других сумасшедших транспортных средствах.",
     "icon": "icons/com.halfbrick.jetpack.png",
     "screenshots": [],
-    "debUrl": "https://drive.usercontent.google.com/download?id=1nPJWmAzGddPFIbcKD7Pjpo9xzOQcjxQ-&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1qWyuoSpdywj443JohkaEUrzgxAARO4Qd&export=download&confirm=t"
   },
   {
     "name": "Temple Run 2",
@@ -27,10 +27,10 @@
     "version": "1.18.1",
     "size": "64.7 МБ",
     "category": "Аркады",
-    "desc": "",
+    "desc": "Экшен-игра с элементами приключений, где игрок управляет персонажем, спасающимся от преследования через головокружительные тропические джунгли, опасные скалы, вулканические пейзажи и заснеженные горы.",
     "icon": "icons/com.imangi.templerun2.png",
     "screenshots": [],
-    "debUrl": "https://drive.usercontent.google.com/download?id=1tl9-oDYuPlApEb1g8144ubivKlX3zsLV&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1SlNaEC1tN3zMredUbEnjuipwE0KaO-Nz&export=download&confirm=t"
   },
   {
     "name": "Hill Climb",
@@ -38,10 +38,32 @@
     "version": "1.24.0",
     "size": "49.1 МБ",
     "category": "Аркады",
-    "desc": "",
+    "desc": "Попробуйте классическую игру Hill Climb Racing с физической моделью, где вы управляете амбициозным гонщиком Биллом, стремящимся покорить опасные трассы Каньона Восхождения и лунные холмы.",
     "icon": "icons/com.fingersoft.hillclimbracing.png",
     "screenshots": [],
-    "debUrl": "https://drive.usercontent.google.com/download?id=13ujnvvdNmORZzunKOXEsgIplS2pk5toF&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1E_ZC6MP9JF4iuXGlqXoyT7VLZIQ4AYg3&export=download&confirm=t"
+  },
+  {
+    "name": "iStunt 2 HD",
+    "bundleId": "com.miniclip.istunt2hd",
+    "version": "1.3.3",
+    "size": "24.4 МБ",
+    "category": "Аркады",
+    "desc": "iStunt 2 HD — спортивная игра-симулятор, предлагающая виртуальное катание на сноуборде по живописным трассам с крутыми виражами и препятствиями.",
+    "icon": "icons/com.miniclip.istunt2hd.png",
+    "screenshots": [],
+    "debUrl": "https://drive.usercontent.google.com/download?id=1Y0k4VjPLRNGCz3mmyskcZTOMTf_xYR7N&export=download&confirm=t"
+  },
+  {
+    "name": "Balatro",
+    "bundleId": "org.legacyios.balatro",
+    "version": "1.0.11",
+    "size": "55.8 МБ",
+    "category": "Настольные",
+    "desc": "Balatro Mobile — это гипнотическая карточная игра, сочетающая покер и солитёр с неожиданными twists! Ваша цель — побеждать Boss Blinds, собирая сильные комбинации, а 150+ уникальных джокеров помогут создавать безумные комбо.",
+    "icon": "icons/org.legacyios.balatro.png",
+    "screenshots": [],
+    "debUrl": "https://drive.usercontent.google.com/download?id=16nu0p1QOQvtuL3qZL1_hqrVN2E93dUxg&export=download&confirm=t"
   },
   {
     "name": "Yozora",
@@ -49,10 +71,10 @@
     "version": "2.4.0-stable",
     "size": "110.9 МБ",
     "category": "Браузеры",
-    "desc": "",
+    "desc": "Современный веб-браузер на iPhone",
     "icon": "icons/com.sqmrak.yozora.png",
     "screenshots": [],
-    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Yozora.ipa"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1rnLm_ikb_MBPLyypdVpauOl7JQNvDiKp&export=download&confirm=t"
   },
   {
     "name": "Shiro",
@@ -63,7 +85,7 @@
     "desc": "",
     "icon": "icons/com.shiro.app.png",
     "screenshots": [],
-    "debUrl": "https://drive.usercontent.google.com/download?id=1ZAQxL4LJe_Fw0nR5Qf8CoFdlyL7v1QEC&export=download&confirm=t"
+    "debUrl": "debs/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82/Shiro%20%282%29.deb"
   },
   {
     "name": "Exteria",
@@ -71,10 +93,10 @@
     "version": "3.5.0-stable",
     "size": "52.8 МБ",
     "category": "Общение",
-    "desc": "",
+    "desc": "Telegram",
     "icon": "icons/com.sqmrak.exteria.png",
     "screenshots": [],
-    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Exteria.ipa"
+    "debUrl": "https://drive.usercontent.google.com/download?id=19zUWCPMQ8LTirkWxK6i7uWhTlVOmG65H&export=download&confirm=t"
   },
   {
     "name": "Shapka",
@@ -82,10 +104,10 @@
     "version": "1.0.0",
     "size": "11.0 МБ",
     "category": "Общение",
-    "desc": "",
+    "desc": "Клиент 4pda",
     "icon": "icons/com.pageflip.shapka.png",
     "screenshots": [],
-    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Shapka.ipa"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1yrC1dDzYpjcIfIcTqgaAxeJMUXJA-nFS&export=download&confirm=t"
   },
   {
     "name": "Weeabu",
@@ -93,9 +115,42 @@
     "version": "1.0.0",
     "size": "9.6 МБ",
     "category": "Общение",
-    "desc": "",
+    "desc": "Пикабу клиент",
     "icon": "icons/ru.sqmrak.weeabu.png",
     "screenshots": [],
-    "debUrl": "https://github.com/Funn1/retrostore-web/releases/download/packs/Weeabu.ipa"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1WBQOCV5Q95qLQL6MBaQXxBb4N3v8sOtT&export=download&confirm=t"
+  },
+  {
+    "name": "Adobe Reader",
+    "bundleId": "com.adobe.Adobe-Reader",
+    "version": "11.2.4",
+    "size": "6.8 МБ",
+    "category": "Офисные",
+    "desc": "Самая популярная программа для просмотра документов электронного формата PDF",
+    "icon": "icons/com.adobe.Adobe-Reader.png",
+    "screenshots": [],
+    "debUrl": "https://drive.usercontent.google.com/download?id=17XOSnJx-70UTpFXWi1hSCsQRoJEle-x6&export=download&confirm=t"
+  },
+  {
+    "name": "Documents",
+    "bundleId": "com.readdle.ReaddleDocsIPad",
+    "version": "5.0.2",
+    "size": "48.0 МБ",
+    "category": "Офисные",
+    "desc": "Documents от компании Readdle — универсальное мобильное приложение для работы с файлами на устройствах iPhone и iPad.",
+    "icon": "icons/com.readdle.ReaddleDocsIPad.png",
+    "screenshots": [],
+    "debUrl": "https://drive.usercontent.google.com/download?id=1ebcT4uzyJJcOWjoD6NFExZRaBFLx0lWF&export=download&confirm=t"
+  },
+  {
+    "name": "Foxit PDF",
+    "bundleId": "com.foxitcorporation.reader",
+    "version": "4.7.1",
+    "size": "41.4 МБ",
+    "category": "Офисные",
+    "desc": "Foxit PDF Editor – это универсальный мобильный редактор PDF, который позволяет просматривать, редактировать и аннотировать PDF-файлы на устройствах iOS в любое время и в любом месте.",
+    "icon": "icons/com.foxitcorporation.reader.png",
+    "screenshots": [],
+    "debUrl": "https://drive.usercontent.google.com/download?id=1UamtSuXp4_CNJpG4gBvSPzL55Ppe8XPh&export=download&confirm=t"
   }
 ]
