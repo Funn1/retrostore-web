@@ -1,56 +1,227 @@
 {
   "com.rovio.BadPiggies": {
-    "desc": "Игровой проект от компании Rovio, представляющий собой головоломку-платформер, где игрокам предстоит конструировать транспортные средства из различных частей и доставлять поросят до яиц, преодолевая препятствия и собирая дополнительные уровни.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1VXzcnc7YOTZGUvx54nPhJgo5yxDADlaJ&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1VXzcnc7YOTZGUvx54nPhJgo5yxDADlaJ&export=download&confirm=t",
+    "author": "Rovio Entertainment",
+    "name_en": "Bad Piggies",
+    "name_src": "86a5bdb2907f",
+    "name_en_hash": "86a5bdb2907f",
+    "desc_en": "A puzzle-platformer from Rovio where you build vehicles from assorted parts and deliver the pigs to the eggs, overcoming obstacles and collecting bonus levels.",
+    "desc_src": "62bee59b5a96",
+    "desc_en_hash": "6ab3f83fbd34",
+    "desc": "Игровой проект от компании Rovio, представляющий собой головоломку-платформер, где игрокам предстоит конструировать транспортные средства из различных частей и доставлять поросят до яиц, преодолевая препятствия и собирая дополнительные уровни."
   },
   "com.halfbrick.jetpack": {
-    "desc": "От создателей Fruit Ninja — безумный бесконечный раннер, где вы присоединяетесь к Барри Стейкфризу в погоне за учеными по лаборатории на реактивных ранцах, гигантских мехах и других сумасшедших транспортных средствах.",
     "debUrl": "https://drive.usercontent.google.com/download?id=1qWyuoSpdywj443JohkaEUrzgxAARO4Qd&export=download&confirm=t",
-    "author": "Halfbrick Studios"
+    "author": "Halfbrick Studios",
+    "name_en": "Jetpack",
+    "name_src": "4b7e2696a0f2",
+    "name_en_hash": "4b7e2696a0f2",
+    "desc_en": "From the makers of Fruit Ninja — a mad endless runner where you join Barry Steakfries chasing scientists through the lab with jetpacks, giant mechs and other crazy vehicles.",
+    "desc_src": "59a4348a30c1",
+    "desc_en_hash": "83dd8faf14ec",
+    "desc": "От создателей Fruit Ninja — безумный бесконечный раннер, где вы присоединяетесь к Барри Стейкфризу в погоне за учеными по лаборатории на реактивных ранцах, гигантских мехах и других сумасшедших транспортных средствах."
   },
   "com.imangi.templerun2": {
-    "desc": "Экшен-игра с элементами приключений, где игрок управляет персонажем, спасающимся от преследования через головокружительные тропические джунгли, опасные скалы, вулканические пейзажи и заснеженные горы.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1SlNaEC1tN3zMredUbEnjuipwE0KaO-Nz&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1SlNaEC1tN3zMredUbEnjuipwE0KaO-Nz&export=download&confirm=t",
+    "author": "Imangi Studios",
+    "name_en": "Temple Run 2",
+    "name_src": "b868a2ad098a",
+    "name_en_hash": "b868a2ad098a",
+    "desc_en": "An action-adventure game where you run from pursuers through dizzying jungle trails, perilous cliffs, volcanic landscapes and snowy mountains.",
+    "desc_src": "46516b18ac43",
+    "desc_en_hash": "e092606ccad1",
+    "desc": "Экшен-игра с элементами приключений, где игрок управляет персонажем, спасающимся от преследования через головокружительные тропические джунгли, опасные скалы, вулканические пейзажи и заснеженные горы."
   },
   "com.fingersoft.hillclimbracing": {
-    "desc": "Попробуйте классическую игру Hill Climb Racing с физической моделью, где вы управляете амбициозным гонщиком Биллом, стремящимся покорить опасные трассы Каньона Восхождения и лунные холмы.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1E_ZC6MP9JF4iuXGlqXoyT7VLZIQ4AYg3&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1E_ZC6MP9JF4iuXGlqXoyT7VLZIQ4AYg3&export=download&confirm=t",
+    "author": "Fingersoft",
+    "name_en": "Hill Climb",
+    "name_src": "9b498b7d61cb",
+    "name_en_hash": "9b498b7d61cb",
+    "desc_en": "Try the classic Hill Climb Racing with its physics-based gameplay, where you drive ambitious uphill racer Bill as he conquers the dangerous trails of Ascension Canyon and the lunar hills.",
+    "desc_src": "2e80f1ebb0c3",
+    "desc_en_hash": "7a99707c0c16",
+    "desc": "Попробуйте классическую игру Hill Climb Racing с физической моделью, где вы управляете амбициозным гонщиком Биллом, стремящимся покорить опасные трассы Каньона Восхождения и лунные холмы."
   },
   "com.miniclip.istunt2hd": {
-    "desc": "iStunt 2 HD — спортивная игра-симулятор, предлагающая виртуальное катание на сноуборде по живописным трассам с крутыми виражами и препятствиями.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1Y0k4VjPLRNGCz3mmyskcZTOMTf_xYR7N&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1Y0k4VjPLRNGCz3mmyskcZTOMTf_xYR7N&export=download&confirm=t",
+    "author": "Miniclip",
+    "name_en": "iStunt 2 HD",
+    "name_src": "5d9a66d4c106",
+    "name_en_hash": "5d9a66d4c106",
+    "desc_en": "iStunt 2 HD is a sports simulator offering virtual snowboarding down scenic slopes with sharp turns and obstacles.",
+    "desc_src": "66995365530b",
+    "desc_en_hash": "57cbdfbeeb31",
+    "desc": "iStunt 2 HD — спортивная игра-симулятор, предлагающая виртуальное катание на сноуборде по живописным трассам с крутыми виражами и препятствиями."
   },
   "org.legacyios.balatro": {
-    "desc": "Balatro Mobile — это гипнотическая карточная игра, сочетающая покер и солитёр с неожиданными twists! Ваша цель — побеждать Boss Blinds, собирая сильные комбинации, а 150+ уникальных джокеров помогут создавать безумные комбо.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=16nu0p1QOQvtuL3qZL1_hqrVN2E93dUxg&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=16nu0p1QOQvtuL3qZL1_hqrVN2E93dUxg&export=download&confirm=t",
+    "author": "LocalThunk, порт Legacy-iOS",
+    "name_en": "Balatro",
+    "name_src": "a9715745a36d",
+    "name_en_hash": "a9715745a36d",
+    "desc_en": "Balatro Mobile is a hypnotic card game mixing poker and solitaire with unexpected twists! Beat the Boss Blinds by building strong hands, and over 150 unique jokers will help you create insane combos.",
+    "desc_src": "62a70837934c",
+    "desc_en_hash": "571046702330",
+    "desc": "Balatro Mobile — это гипнотическая карточная игра, сочетающая покер и солитёр с неожиданными twists! Ваша цель — побеждать Boss Blinds, собирая сильные комбинации, а 150+ уникальных джокеров помогут создавать безумные комбо."
   },
   "com.sqmrak.yozora": {
-    "desc": "Современный веб-браузер на iPhone",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1rnLm_ikb_MBPLyypdVpauOl7JQNvDiKp&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1rnLm_ikb_MBPLyypdVpauOl7JQNvDiKp&export=download&confirm=t",
+    "author": "sqmrak",
+    "name_en": "Yozora",
+    "name_src": "595549d71da3",
+    "name_en_hash": "595549d71da3",
+    "desc_en": "A modern web browser for iPhone",
+    "desc_src": "6b7a24280002",
+    "desc_en_hash": "b28a6480123c",
+    "desc": "Современный веб-браузер на iPhone"
   },
-  "com.shiro.app": {},
+  "com.shiro.app": {
+    "name_en": "Shiro",
+    "name_src": "2bfaa56df9bb",
+    "name_en_hash": "2bfaa56df9bb",
+    "author": "sqmrak"
+  },
   "com.sqmrak.exteria": {
-    "desc": "Telegram",
-    "debUrl": "https://drive.usercontent.google.com/download?id=19zUWCPMQ8LTirkWxK6i7uWhTlVOmG65H&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=19zUWCPMQ8LTirkWxK6i7uWhTlVOmG65H&export=download&confirm=t",
+    "author": "sqmrak",
+    "name_en": "Exteria",
+    "name_src": "3e95f63749c5",
+    "name_en_hash": "3e95f63749c5",
+    "desc_en": "A Telegram client",
+    "desc_src": "edbea9ff1a78",
+    "desc_en_hash": "8d398b38f4ae",
+    "desc": "Telegram"
   },
   "com.pageflip.shapka": {
-    "desc": "Клиент 4pda",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1yrC1dDzYpjcIfIcTqgaAxeJMUXJA-nFS&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1yrC1dDzYpjcIfIcTqgaAxeJMUXJA-nFS&export=download&confirm=t",
+    "author": "sqmrak",
+    "name_en": "Shapka",
+    "name_src": "59ce3f79ddc1",
+    "name_en_hash": "59ce3f79ddc1",
+    "desc_en": "A 4pda forum client",
+    "desc_src": "3b68df7195a9",
+    "desc_en_hash": "36e08e2d2ee1",
+    "desc": "Клиент 4pda"
   },
   "ru.sqmrak.weeabu": {
-    "desc": "Пикабу клиент",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1WBQOCV5Q95qLQL6MBaQXxBb4N3v8sOtT&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1WBQOCV5Q95qLQL6MBaQXxBb4N3v8sOtT&export=download&confirm=t",
+    "author": "sqmrak",
+    "name_en": "Weeabu",
+    "name_src": "4ffd35e847eb",
+    "name_en_hash": "4ffd35e847eb",
+    "desc_en": "A Pikabu client",
+    "desc_src": "32f4caf67482",
+    "desc_en_hash": "c3ba8de7f189",
+    "desc": "Пикабу клиент"
   },
   "com.adobe.Adobe-Reader": {
-    "desc": "Самая популярная программа для просмотра документов электронного формата PDF",
-    "debUrl": "https://drive.usercontent.google.com/download?id=17XOSnJx-70UTpFXWi1hSCsQRoJEle-x6&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=17XOSnJx-70UTpFXWi1hSCsQRoJEle-x6&export=download&confirm=t",
+    "author": "Adobe",
+    "name_en": "Adobe Reader",
+    "name_src": "4bf883d4705c",
+    "name_en_hash": "4bf883d4705c",
+    "desc_en": "The most popular app for viewing PDF documents",
+    "desc_src": "433bb3f67822",
+    "desc_en_hash": "7dba9cb32a18",
+    "desc": "Самая популярная программа для просмотра документов электронного формата PDF"
   },
   "com.readdle.ReaddleDocsIPad": {
-    "desc": "Documents от компании Readdle — универсальное мобильное приложение для работы с файлами на устройствах iPhone и iPad.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1ebcT4uzyJJcOWjoD6NFExZRaBFLx0lWF&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1ebcT4uzyJJcOWjoD6NFExZRaBFLx0lWF&export=download&confirm=t",
+    "author": "Readdle",
+    "name_en": "Documents",
+    "name_src": "687c82861c95",
+    "name_en_hash": "687c82861c95",
+    "desc_en": "Documents by Readdle is an all-in-one mobile file manager for iPhone and iPad.",
+    "desc_src": "a6a13a454b86",
+    "desc_en_hash": "719647a4c8dc",
+    "desc": "Documents от компании Readdle — универсальное мобильное приложение для работы с файлами на устройствах iPhone и iPad."
   },
   "com.foxitcorporation.reader": {
-    "desc": "Foxit PDF Editor – это универсальный мобильный редактор PDF, который позволяет просматривать, редактировать и аннотировать PDF-файлы на устройствах iOS в любое время и в любом месте.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1UamtSuXp4_CNJpG4gBvSPzL55Ppe8XPh&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1UamtSuXp4_CNJpG4gBvSPzL55Ppe8XPh&export=download&confirm=t",
+    "author": "Foxit Corporation",
+    "name_en": "Foxit PDF",
+    "name_src": "ff4fe8383c3d",
+    "name_en_hash": "ff4fe8383c3d",
+    "desc_en": "Foxit PDF Editor is a versatile mobile PDF editor that lets you view, edit and annotate PDF files on iOS devices anytime, anywhere.",
+    "desc_src": "b070ac1630a2",
+    "desc_en_hash": "20764d6f1573",
+    "desc": "Foxit PDF Editor – это универсальный мобильный редактор PDF, который позволяет просматривать, редактировать и аннотировать PDF-файлы на устройствах iOS в любое время и в любом месте."
+  },
+  "com.gametornado.shortlife": {
+    "name_en": "Short Life",
+    "name_src": "04ac8430598c",
+    "name_en_hash": "04ac8430598c",
+    "author": "gametornado"
+  },
+  "com.agilebits.onepassword-ios": {
+    "author": "AgileBits Inc.",
+    "name_en": "1Password",
+    "name_src": "08bc4be48b83",
+    "name_en_hash": "08bc4be48b83"
+  },
+  "com.dolphin.browser.iphone": {
+    "author": "MoboTap Inc.",
+    "name_en": "Dolphin",
+    "name_src": "b352a36f62c2",
+    "name_en_hash": "b352a36f62c2"
+  },
+  "com.getdropbox.Dropbox": {
+    "name_en": "Dropbox",
+    "name_src": "ac88abd7dfaa",
+    "name_en_hash": "ac88abd7dfaa",
+    "author": "Dropbox, Inc."
+  },
+  "com.githublegacy.ipa": {
+    "name_en": "GitHub",
+    "name_src": "5442e2b64fa0",
+    "name_en_hash": "5442e2b64fa0"
+  },
+  "com.sqmrak.rewind": {
+    "name_en": "Rewind",
+    "name_src": "f7b6a2535217",
+    "name_en_hash": "f7b6a2535217"
+  },
+  "com.sashok.vkvlegacy": {
+    "author": "VKV Legacy",
+    "name_en": "VKV Legacy",
+    "name_src": "cb2f47c4aa24",
+    "name_en_hash": "cb2f47c4aa24"
+  },
+  "com.flipboard.flipboard-ipad": {
+    "author": "Flipboard Inc.",
+    "name_en": "Flipboard",
+    "name_src": "3b713b2bde03",
+    "name_en_hash": "3b713b2bde03"
+  },
+  "com.norfello.docscanner": {
+    "author": "Haave Oy",
+    "name_en": "DocScanner",
+    "name_src": "d5eaa4208c74",
+    "name_en_hash": "d5eaa4208c74"
+  },
+  "com.intsig.CamScannerLite": {
+    "name_en": "CamScanner Lite",
+    "name_src": "a3154abdd32e",
+    "name_en_hash": "a3154abdd32e",
+    "author": "INTSIG Information Co., Ltd"
+  },
+  "com.guidedways.2Do": {
+    "author": "Guided Ways Technologies Ltd",
+    "name_en": "2Do",
+    "name_src": "5c4a383f08de",
+    "name_en_hash": "5c4a383f08de"
+  },
+  "com.brid.AwesomeNoteHD": {
+    "author": "BRID",
+    "name_en": "aNote HD",
+    "name_src": "8f46b072f102",
+    "name_en_hash": "8f46b072f102"
+  },
+  "com.senko.app.tunnel": {
+    "name_en": "Senko VPN",
+    "name_src": "676c21625c22",
+    "name_en_hash": "676c21625c22",
+    "author": "sqmrak"
   }
 }

@@ -1,0 +1,249 @@
+{
+  "com.rovio.BadPiggies": {
+    "desc": "Игровой проект от компании Rovio, представляющий собой головоломку-платформер, где игрокам предстоит конструировать транспортные средства из различных частей и доставлять поросят до яиц, преодолевая препятствия и собирая дополнительные уровни.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1VXzcnc7YOTZGUvx54nPhJgo5yxDADlaJ&export=download&confirm=t",
+    "author": "Rovio Entertainment",
+    "desc_en": "A puzzle-platformer from Rovio where you build vehicles from assorted parts and deliver the pigs to the eggs, overcoming obstacles and collecting bonus levels.",
+    "name_en": "Bad Piggies",
+    "desc_src": "62bee59b5a96",
+    "desc_en_hash": "6ab3f83fbd34",
+    "name_src": "86a5bdb2907f",
+    "name_en_hash": "86a5bdb2907f"
+  },
+  "com.halfbrick.jetpack": {
+    "desc": "От создателей Fruit Ninja — безумный бесконечный раннер, где вы присоединяетесь к Барри Стейкфризу в погоне за учеными по лаборатории на реактивных ранцах, гигантских мехах и других сумасшедших транспортных средствах.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1qWyuoSpdywj443JohkaEUrzgxAARO4Qd&export=download&confirm=t",
+    "author": "Halfbrick Studios",
+    "desc_en": "From the makers of Fruit Ninja — a mad endless runner where you join Barry Steakfries chasing scientists through the lab with jetpacks, giant mechs and other crazy vehicles.",
+    "name_en": "Jetpack",
+    "desc_src": "59a4348a30c1",
+    "desc_en_hash": "83dd8faf14ec",
+    "name_src": "4b7e2696a0f2",
+    "name_en_hash": "4b7e2696a0f2"
+  },
+  "com.imangi.templerun2": {
+    "desc": "Экшен-игра с элементами приключений, где игрок управляет персонажем, спасающимся от преследования через головокружительные тропические джунгли, опасные скалы, вулканические пейзажи и заснеженные горы.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1SlNaEC1tN3zMredUbEnjuipwE0KaO-Nz&export=download&confirm=t",
+    "author": "Imangi Studios",
+    "desc_en": "An action-adventure game where you run from pursuers through dizzying jungle trails, perilous cliffs, volcanic landscapes and snowy mountains.",
+    "name_en": "Temple Run 2",
+    "desc_src": "46516b18ac43",
+    "desc_en_hash": "e092606ccad1",
+    "name_src": "b868a2ad098a",
+    "name_en_hash": "b868a2ad098a"
+  },
+  "com.fingersoft.hillclimbracing": {
+    "desc": "Попробуйте классическую игру Hill Climb Racing с физической моделью, где вы управляете амбициозным гонщиком Биллом, стремящимся покорить опасные трассы Каньона Восхождения и лунные холмы.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1E_ZC6MP9JF4iuXGlqXoyT7VLZIQ4AYg3&export=download&confirm=t",
+    "author": "Fingersoft",
+    "desc_en": "Try the classic Hill Climb Racing with its physics-based gameplay, where you drive ambitious uphill racer Bill as he conquers the dangerous trails of Ascension Canyon and the lunar hills.",
+    "name_en": "Hill Climb",
+    "desc_src": "2e80f1ebb0c3",
+    "desc_en_hash": "7a99707c0c16",
+    "name_src": "9b498b7d61cb",
+    "name_en_hash": "9b498b7d61cb"
+  },
+  "com.miniclip.istunt2hd": {
+    "desc": "iStunt 2 HD — спортивная игра-симулятор, предлагающая виртуальное катание на сноуборде по живописным трассам с крутыми виражами и препятствиями.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1Y0k4VjPLRNGCz3mmyskcZTOMTf_xYR7N&export=download&confirm=t",
+    "author": "Miniclip",
+    "desc_en": "iStunt 2 HD is a sports simulator offering virtual snowboarding down scenic slopes with sharp turns and obstacles.",
+    "name_en": "iStunt 2 HD",
+    "desc_src": "66995365530b",
+    "desc_en_hash": "57cbdfbeeb31",
+    "name_src": "5d9a66d4c106",
+    "name_en_hash": "5d9a66d4c106"
+  },
+  "org.legacyios.balatro": {
+    "desc": "Balatro Mobile — это гипнотическая карточная игра, сочетающая покер и солитёр с неожиданными twists! Ваша цель — побеждать Boss Blinds, собирая сильные комбинации, а 150+ уникальных джокеров помогут создавать безумные комбо.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=16nu0p1QOQvtuL3qZL1_hqrVN2E93dUxg&export=download&confirm=t",
+    "author": "LocalThunk, порт Legacy-iOS",
+    "desc_en": "Balatro Mobile is a hypnotic card game mixing poker and solitaire with unexpected twists! Beat the Boss Blinds by building strong hands, and over 150 unique jokers will help you create insane combos.",
+    "name_en": "Balatro",
+    "desc_src": "62a70837934c",
+    "desc_en_hash": "571046702330",
+    "name_src": "a9715745a36d",
+    "name_en_hash": "a9715745a36d"
+  },
+  "com.sqmrak.yozora": {
+    "desc": "Современный веб-браузер на iPhone",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1rnLm_ikb_MBPLyypdVpauOl7JQNvDiKp&export=download&confirm=t",
+    "author": "sqmrak",
+    "desc_en": "A modern web browser for iPhone",
+    "name_en": "Yozora",
+    "desc_src": "6b7a24280002",
+    "desc_en_hash": "b28a6480123c",
+    "name_src": "595549d71da3",
+    "name_en_hash": "595549d71da3"
+  },
+  "com.shiro.app": {
+    "name_en": "Shiro",
+    "name_src": "2bfaa56df9bb",
+    "name_en_hash": "2bfaa56df9bb",
+    "desc_en": "Cloudflare WARP client for jailbroken iOS 5 and later",
+    "desc_src": "7ee312792fc9",
+    "desc_en_hash": "7ee312792fc9",
+    "desc": "Cloudflare WARP client for jailbroken iOS 5 and later",
+    "author": "sqmrak"
+  },
+  "com.sqmrak.exteria": {
+    "desc": "Telegram",
+    "debUrl": "https://drive.usercontent.google.com/download?id=19zUWCPMQ8LTirkWxK6i7uWhTlVOmG65H&export=download&confirm=t",
+    "author": "sqmrak",
+    "desc_en": "A Telegram client",
+    "name_en": "Exteria",
+    "desc_src": "edbea9ff1a78",
+    "desc_en_hash": "8d398b38f4ae",
+    "name_src": "3e95f63749c5",
+    "name_en_hash": "3e95f63749c5"
+  },
+  "com.pageflip.shapka": {
+    "desc": "Клиент 4pda",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1yrC1dDzYpjcIfIcTqgaAxeJMUXJA-nFS&export=download&confirm=t",
+    "author": "sqmrak",
+    "desc_en": "A 4pda forum client",
+    "name_en": "Shapka",
+    "desc_src": "3b68df7195a9",
+    "desc_en_hash": "36e08e2d2ee1",
+    "name_src": "59ce3f79ddc1",
+    "name_en_hash": "59ce3f79ddc1"
+  },
+  "ru.sqmrak.weeabu": {
+    "desc": "Пикабу клиент",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1WBQOCV5Q95qLQL6MBaQXxBb4N3v8sOtT&export=download&confirm=t",
+    "author": "sqmrak",
+    "desc_en": "A Pikabu client",
+    "name_en": "Weeabu",
+    "desc_src": "32f4caf67482",
+    "desc_en_hash": "c3ba8de7f189",
+    "name_src": "4ffd35e847eb",
+    "name_en_hash": "4ffd35e847eb"
+  },
+  "com.adobe.Adobe-Reader": {
+    "desc": "Самая популярная программа для просмотра документов электронного формата PDF",
+    "debUrl": "https://drive.usercontent.google.com/download?id=17XOSnJx-70UTpFXWi1hSCsQRoJEle-x6&export=download&confirm=t",
+    "author": "Adobe",
+    "desc_en": "The most popular app for viewing PDF documents",
+    "name_en": "Adobe Reader",
+    "desc_src": "433bb3f67822",
+    "desc_en_hash": "7dba9cb32a18",
+    "name_src": "4bf883d4705c",
+    "name_en_hash": "4bf883d4705c"
+  },
+  "com.readdle.ReaddleDocsIPad": {
+    "desc": "Documents от компании Readdle — универсальное мобильное приложение для работы с файлами на устройствах iPhone и iPad.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1ebcT4uzyJJcOWjoD6NFExZRaBFLx0lWF&export=download&confirm=t",
+    "author": "Readdle",
+    "desc_en": "Documents by Readdle is an all-in-one mobile file manager for iPhone and iPad.",
+    "name_en": "Documents",
+    "desc_src": "a6a13a454b86",
+    "desc_en_hash": "719647a4c8dc",
+    "name_src": "687c82861c95",
+    "name_en_hash": "687c82861c95"
+  },
+  "com.foxitcorporation.reader": {
+    "desc": "Foxit PDF Editor – это универсальный мобильный редактор PDF, который позволяет просматривать, редактировать и аннотировать PDF-файлы на устройствах iOS в любое время и в любом месте.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1UamtSuXp4_CNJpG4gBvSPzL55Ppe8XPh&export=download&confirm=t",
+    "author": "Foxit Corporation",
+    "desc_en": "Foxit PDF Editor is a versatile mobile PDF editor that lets you view, edit and annotate PDF files on iOS devices anytime, anywhere.",
+    "name_en": "Foxit PDF",
+    "desc_src": "b070ac1630a2",
+    "desc_en_hash": "20764d6f1573",
+    "name_src": "ff4fe8383c3d",
+    "name_en_hash": "ff4fe8383c3d"
+  },
+  "com.gametornado.shortlife": {
+    "name_en": "Short Life",
+    "desc_en": "Short Life is an awesome platform game with a unique twist – you must control our hero and attempt to guide him through a series of different levels. This might sound conventional, but you must also guide him safely without causing him harm or dislodging any of his limbs!\n\nThe game contains 60 levels - and all of them are for free.\nYou can choose between 2 controls - joystick and buttons.\n\nWatch out for various obstacles on each level – you must avoid contact with spikes, jump over mines and look out for other devastating traps. The various traps will cause unimaginable harm to your hero – mines for example will blow your character into tiny gory pieces! This game requires great timing and reflexes and is a huge amount of fun!\n\n- Plenty of traps that are waiting for you\n-You can jump, crouch, run and hold to avoid the traps\n-Unlock-able heroes\n\nShort Life is a bizarre and funny rag-doll running and jumping game. What’s your goal? Just don’t die. Try to get to the end of every level without being painfully killed by all those spikes, saws, bombs and many other kinds of deadly traps. Pay attention to the hints on the screen, they could save your life, and also try collect all stars on your way to unlock new characters. How many times are you going to die trying to complete all levels? Life is short? Find out right now! Have fun with Short Life!\n\nThe life of a video game hero can be very short, especially when taking unnecessary risks. And the game short life is the specific example, you will help your hero to reach the end of each level alive ... and whole! Or you can also have fun testing all the many ways to die of your character. Cut by a saw, crushed like a mashed pot, pierced by an arrow or exploded by an incendiary barrel, there are dozens of ways to kill your hero.",
+    "desc_src": "4f93e1b3e759",
+    "desc_en_hash": "4f93e1b3e759",
+    "name_src": "04ac8430598c",
+    "name_en_hash": "04ac8430598c",
+    "desc": "Short Life is an awesome platform game with a unique twist – you must control our hero and attempt to guide him through a series of different levels. This might sound conventional, but you must also guide him safely without causing him harm or dislodging any of his limbs!\n\nThe game contains 60 levels - and all of them are for free.\nYou can choose between 2 controls - joystick and buttons.\n\nWatch out for various obstacles on each level – you must avoid contact with spikes, jump over mines and look out for other devastating traps. The various traps will cause unimaginable harm to your hero – mines for example will blow your character into tiny gory pieces! This game requires great timing and reflexes and is a huge amount of fun!\n\n- Plenty of traps that are waiting for you\n-You can jump, crouch, run and hold to avoid the traps\n-Unlock-able heroes\n\nShort Life is a bizarre and funny rag-doll running and jumping game. What’s your goal? Just don’t die. Try to get to the end of every level without being painfully killed by all those spikes, saws, bombs and many other kinds of deadly traps. Pay attention to the hints on the screen, they could save your life, and also try collect all stars on your way to unlock new characters. How many times are you going to die trying to complete all levels? Life is short? Find out right now! Have fun with Short Life!\n\nThe life of a video game hero can be very short, especially when taking unnecessary risks. And the game short life is the specific example, you will help your hero to reach the end of each level alive ... and whole! Or you can also have fun testing all the many ways to die of your character. Cut by a saw, crushed like a mashed pot, pierced by an arrow or exploded by an incendiary barrel, there are dozens of ways to kill your hero.",
+    "author": "gametornado"
+  },
+  "com.agilebits.onepassword-ios": {
+    "author": "AgileBits Inc.",
+    "name_en": "1Password",
+    "desc_en": "We are retiring 1Password 7 soon. Please upgrade to 1Password 8 to continue using the 1Password apps without interruption.\n\n1Password remembers all your passwords for you, and keeps them safe and secure behind the one password that only you know.\n\n1Password: the password manager that's as beautiful and simple as it is secure. Just add your passwords and let 1Password do the rest. Sign in to websites and apps with just a few taps, and use the password generator to change your passwords and make them stronger.\n\n**Webby Award Winner**!\n\nTry 1Password free for 30 days, then keep going with a 1Password subscription*.\n\nPUT PASSWORDS IN THEIR PLACE\n\n◆  Create strong, unique passwords and memorizable pass-phrases for your online accounts\n◆  Fill usernames, passwords, credit card numbers and addresses into websites and supported apps\n◆  Access your information on all your mobile devices and computers\n\nGET ORGANIZED\n\n◆  Store items in more than a dozen categories: logins, credit cards, addresses, notes, bank accounts, driver’s licenses, passports, and more\n◆  Create multiple vaults to keep different areas of your life separate\n◆  Organize your information with tags and favorites\n◆  Add custom fields to your items to store security questions, extra URLs, and any other information you can think of\n◆  Use Spotlight to search for information when you need it\n\nSTAY SAFE\n\nEverything you store in 1Password is protected by a Master Password that only you know. 1Password uses end-to-end encryption, so your data is only ever decrypted offline. The encryption keys never leave your device, and you are the only one who can see your passwords.\n\n◆  Unlock the app quickly and securely with Face ID\n◆  Lock the app automatically to ensure your data is protected, even if your device is lost or stolen\n◆  Use 1Password as your authenticator: store two-factor authentication codes and access them quickly when it's time to sign in\n◆  Get alerts when a site you use has been compromised and you need to change your passwords\n\nSHARE WITH TEAMS AND FAMILIES\n\n1Password for iOS has full support for team and family accounts. It’s never been so easy to share the simple security of 1Password with those you work and live with.\n\n◆ Add all your accounts — family, team, individual — and see all your information in one place\n◆ Easily migrate information between accounts\n◆ Share passwords, documents, and more with teammates and family members\n\nTRY FREE\n\nGet a free trial when you install 1Password, and subscribe at any time using the in-app purchase*.\n\nYour subscription includes the full 1Password experience for all your computers and mobile devices. Your data syncs securely and automatically between your devices, and can also be accessed on the web.\n\nLOVED AND USED BY MILLIONS\n\n1Password has been highlighted in The New York Times, The Wall Street Journal, Forbes, The Verge, Ars Technica, Mashable, and The Guardian. We’ve also received many awesome honors:\n\n◆ Named One of The World’s Greatest 100 Apps by Business Insider\n◆ Inducted into Macworld’s App Hall of Fame\n◆ Received an Ars Design Award\n\nWe’re proud of this recognition, and we’re even happier that millions of people love and use 1Password every day.\n\nWe love 1Password and strive to make it the best it can be. Connect with us with us at support@1password.com, @1Password on Twitter, and Facebook.com/1Password!\n\n* 1Password is a monthly service that costs $4.99 for individuals or $7.99 for a family of 5 (prices vary by region). Payment will be charged to iTunes Account at confirmation of purchase and auto-renews at the same price unless disabled in iTunes Account Settings at least 24 hours before the end of the current period. Your subscription can be managed in your iTunes Account Settings. Any unused portion of a free trial period, if offered, will be forfeited when you purchase a subscription.\n* Privacy policy: https://1password.com/legal/privacy/\n* Terms of Use: https://1password.com/legal/terms-of-service/",
+    "desc_src": "f59fc10eff62",
+    "desc_en_hash": "f59fc10eff62",
+    "name_src": "08bc4be48b83",
+    "name_en_hash": "08bc4be48b83",
+    "desc": "We are retiring 1Password 7 soon. Please upgrade to 1Password 8 to continue using the 1Password apps without interruption.\n\n1Password remembers all your passwords for you, and keeps them safe and secure behind the one password that only you know.\n\n1Password: the password manager that's as beautiful and simple as it is secure. Just add your passwords and let 1Password do the rest. Sign in to websites and apps with just a few taps, and use the password generator to change your passwords and make them stronger.\n\n**Webby Award Winner**!\n\nTry 1Password free for 30 days, then keep going with a 1Password subscription*.\n\nPUT PASSWORDS IN THEIR PLACE\n\n◆  Create strong, unique passwords and memorizable pass-phrases for your online accounts\n◆  Fill usernames, passwords, credit card numbers and addresses into websites and supported apps\n◆  Access your information on all your mobile devices and computers\n\nGET ORGANIZED\n\n◆  Store items in more than a dozen categories: logins, credit cards, addresses, notes, bank accounts, driver’s licenses, passports, and more\n◆  Create multiple vaults to keep different areas of your life separate\n◆  Organize your information with tags and favorites\n◆  Add custom fields to your items to store security questions, extra URLs, and any other information you can think of\n◆  Use Spotlight to search for information when you need it\n\nSTAY SAFE\n\nEverything you store in 1Password is protected by a Master Password that only you know. 1Password uses end-to-end encryption, so your data is only ever decrypted offline. The encryption keys never leave your device, and you are the only one who can see your passwords.\n\n◆  Unlock the app quickly and securely with Face ID\n◆  Lock the app automatically to ensure your data is protected, even if your device is lost or stolen\n◆  Use 1Password as your authenticator: store two-factor authentication codes and access them quickly when it's time to sign in\n◆  Get alerts when a site you use has been compromised and you need to change your passwords\n\nSHARE WITH TEAMS AND FAMILIES\n\n1Password for iOS has full support for team and family accounts. It’s never been so easy to share the simple security of 1Password with those you work and live with.\n\n◆ Add all your accounts — family, team, individual — and see all your information in one place\n◆ Easily migrate information between accounts\n◆ Share passwords, documents, and more with teammates and family members\n\nTRY FREE\n\nGet a free trial when you install 1Password, and subscribe at any time using the in-app purchase*.\n\nYour subscription includes the full 1Password experience for all your computers and mobile devices. Your data syncs securely and automatically between your devices, and can also be accessed on the web.\n\nLOVED AND USED BY MILLIONS\n\n1Password has been highlighted in The New York Times, The Wall Street Journal, Forbes, The Verge, Ars Technica, Mashable, and The Guardian. We’ve also received many awesome honors:\n\n◆ Named One of The World’s Greatest 100 Apps by Business Insider\n◆ Inducted into Macworld’s App Hall of Fame\n◆ Received an Ars Design Award\n\nWe’re proud of this recognition, and we’re even happier that millions of people love and use 1Password every day.\n\nWe love 1Password and strive to make it the best it can be. Connect with us with us at support@1password.com, @1Password on Twitter, and Facebook.com/1Password!\n\n* 1Password is a monthly service that costs $4.99 for individuals or $7.99 for a family of 5 (prices vary by region). Payment will be charged to iTunes Account at confirmation of purchase and auto-renews at the same price unless disabled in iTunes Account Settings at least 24 hours before the end of the current period. Your subscription can be managed in your iTunes Account Settings. Any unused portion of a free trial period, if offered, will be forfeited when you purchase a subscription.\n* Privacy policy: https://1password.com/legal/privacy/\n* Terms of Use: https://1password.com/legal/terms-of-service/"
+  },
+  "com.dolphin.browser.iphone": {
+    "author": "MoboTap Inc.",
+    "name_en": "Dolphin",
+    "name_src": "b352a36f62c2",
+    "name_en_hash": "b352a36f62c2"
+  },
+  "com.getdropbox.Dropbox": {
+    "name_en": "Dropbox",
+    "name_src": "ac88abd7dfaa",
+    "name_en_hash": "ac88abd7dfaa",
+    "desc": "Dropbox позволяет загружать, сохранять и отправлять фотографии и файлы в облачное хранилище. Создавайте резервные копии и синхронизируйте изображения, видео, документы и другие файлы с облачным хранилищем и получайте к ним доступ с любого устройства и где бы вы ни находились. Благодаря улучшенным функциям обмена данными теперь можно легко делиться фотографиями и файлами с семьей, друзьями и коллегами.\n \n Какие возможности станут вам доступны:\n • Автоматически и в фоновом режиме загружайте в облачное хранилище фотографии, видео и другие изображения с вашего устройства, чтобы легко делиться ими.\n • Получайте доступ к любым файлам в вашем аккаунте (даже без подключения к Интернету) и просматривайте файлы более чем 175 различных форматов без использования специальных программ.\n • Используя ссылки, легко делитесь большими файлами даже с теми пользователями, у которых нет аккаунта Dropbox.\n • Сканируйте документы, чеки, удостоверения личности, фотографии и другие материалы с помощью мобильного устройства, превращайте их в высококачественные PDF-файлы и делитесь ими с кем угодно.\n • Синхронизируйте папки между облачным хранилищем Dropbox и компьютерами Windows или Mac, используя инструменты для резервного копирования, а также восстанавливайте прежние версии документов и удаленные файлы с помощью истории версий и функции восстановления файлов.\n \n Зарегистрируйтесь сейчас, чтобы опробовать тарифный план Dropbox Plus бесплатно. Получите 2 Тбайта (2000 Гбайт) места в хранилище — этого достаточно, чтобы сохранить файлы со всех подключенных устройств. А функция Dropbox Rewind позволит вам восстанавливать прежние версии любых файлов, папок или всего аккаунта в течение 30 дней.\n \n Прежде чем вы сможете активировать ознакомительную версию или оплатить подписку, вы увидите ее стоимость. Она будет взиматься в вашем аккаунте Apple ID после подтверждения покупки или обновления подписки и может варьироваться в зависимости от выбранного тарифного плана и региона. Подписка Dropbox будет обновляться ежемесячно или еженедельно в зависимости от выбранного тарифного плана. Счет на оплату обновленной подписки будет выставлен вам за 24 часа до окончания текущего платежного периода. Если вас это не устраивает, то вы можете отключить автообновление. Это нужно сделать по меньшей мере за 24 часа до того, как подписка обновится. Автообновление можно отключить в любое время в настройках аккаунта Apple ID. После совершения покупки вы сможете управлять подписками и отменять их в настройках своего аккаунта в App Store.\n \n Dropbox — это признанный лидер в области защищенных облачных решений. Свои конфиденциальные данные нам доверяют компании из списка Fortune 500. Более 14 миллионов пользователей платных аккаунтов выбирают Dropbox, поскольку могут быть уверены, что эта компания заботится о безопасности и конфиденциальности данных пользователей независимо от того, кто они и где находятся. Dropbox может стать для вас единым хранилищем данных и удобным решением для управления и обмена файлами на любом устройстве.\n \n \n Мы будем рады узнать ваше мнение о наших продуктах! Присоединяйтесь к сообществу Dropbox: https://www.dropboxforum.com\n Условия обслуживания: https://www.dropbox.com/terms\n Политика конфиденциальности: https://www.dropbox.com/privacy",
+    "author": "Dropbox, Inc.",
+    "desc_en": "Dropbox allows you to upload, save and send photos and files to cloud storage. Back up and sync images, videos, documents and other files to cloud storage and access them from any device, wherever you are. With improved sharing features, you can now easily share photos and files with family, friends and colleagues.\n \n What opportunities will be available to you:\n • Automatically and silently upload photos, videos, and other images from your device to the cloud for easy sharing.\n • Access any files in your account (even without an Internet connection) and view files in more than 175 different formats without using special programs.\n • Using links, easily share large files even with people who don't have a Dropbox account.\n • Scan documents, receipts, ID cards, photos and more with your mobile device, turn them into high-quality PDFs, and share them with anyone.\n • Sync folders between Dropbox cloud storage and your Windows or Mac computers using backup tools, and recover older versions of documents and deleted files using version history and file recovery.\nSign up now to try Dropbox Plus for free. Get 2 TB (2000 GB) of storage space—enough to save files from all your connected devices. And Dropbox Rewind lets you restore previous versions of any files, folders, or entire account within 30 days.\n \n Before you can activate your trial or pay for your subscription, you'll see the cost. It will be charged to your Apple ID at confirmation of purchase or subscription renewal and may vary depending on the subscription plan and region selected. Your Dropbox subscription will renew monthly or weekly depending on the plan you choose. You will be invoiced for your upgraded subscription 24 hours prior to the end of your current billing period. If this does not suit you, then you can disable auto-update. This must be done at least 24 hours before your subscription renews. You can turn off auto-renewal at any time in your Apple ID account settings. After you make a purchase, you can manage and cancel your subscriptions in your App Store account settings.\nDropbox is a recognized leader in secure cloud solutions. Fortune 500 companies trust us with their sensitive data. More than 14 million paid users choose Dropbox because they can trust that the company cares about the security and privacy of their users' data, no matter who they are or where they are. Dropbox can be your unified data storage and convenient solution for managing and sharing files on any device.\n \n \n We'd love to hear your opinion about our products! Join the Dropbox community: https://www.dropboxforum.com\n Terms of Service: https://www.dropbox.com/terms\n Privacy Policy: https://www.dropbox.com/privacy",
+    "desc_src": "f2b4fbb92b22",
+    "desc_en_hash": "e3c635706119"
+  },
+  "com.githublegacy.ipa": {
+    "name_en": "GitHub",
+    "name_src": "5442e2b64fa0",
+    "name_en_hash": "5442e2b64fa0"
+  },
+  "com.sqmrak.rewind": {
+    "name_en": "Rewind",
+    "name_src": "f7b6a2535217",
+    "name_en_hash": "f7b6a2535217"
+  },
+  "com.sashok.vkvlegacy": {
+    "author": "VKV Legacy",
+    "name_en": "VKV Legacy",
+    "name_src": "cb2f47c4aa24",
+    "name_en_hash": "cb2f47c4aa24"
+  },
+  "com.flipboard.flipboard-ipad": {
+    "author": "Flipboard Inc.",
+    "name_en": "Flipboard",
+    "desc_en": "Flipboard curates the world's most interesting news for you. Thanks to this, you can receive information that is relevant and interesting to you. Time spent reading educational, informative and inspiring articles tailored to your interests is time well spent! \n \nMillions of people around the world use the award-winning Flipboard app every day, bringing you news, trending articles and discussions to help you get the full picture and easily share your ideas with others. \n \nDownload the app, select your interests, and Flipboard will create a Smart Magazine for you on every topic, automatically featuring articles, videos, and tweets. All you have to do is get comfortable and scroll through the most relevant and interesting stories of our time. Focus on what really matters to you, rather than random posts about the lives of people you barely know. \n \nIf you find articles that you want to read later, or that you think other people would be interested in, use + to add them to your personal journals. You can collect any type of content for yourself, other people, and even within a single group (such as a team, family, or friends). Share your magazines so people with similar interests can find you. \n \nDownload Flipboard and get started today - it's free! \n \nUSE YOUR TIME WISELY ON FLIPBOARD: \n \n• Read articles from the BBC Russian Service, The Viilage, Wonderzine, N+1, Inc Russia, Vogue Russia, Harper’s Bazaar Russia, Vedomosti, Sports.ru and many other publishers from around the world. \n• Create your own Smart Magazines: combine sources, people and even hashtags into a single thematic feed. \n• Use the Carousel on Home as your personal newsstand: you can place up to 9 of your favorite magazines here for quick access to topics that interest you. \n• Read the “Highlights of the Day” section: don’t miss important news in the daily digest. \n• Collect materials that interest you: select articles on specific topics and add them to your personal journals. \n• Enjoy the diversity of Flipboard: We have 26 localized editions, including versions for Australia, Brazil, Turkey, India and China.\n \n \nStay connected with Flipboard \nFor updates and trending articles from our blog, including Flipboard tips and interviews with actors, writers, musicians and more, join us: \nwww.twitter.com/@flipboard_cis \nwww.facebook.com/Flipboard \nhttps://www.linkedin.com/company/flipboard-inc- \n \n \nTo watch a video on using Flipboard, go to https://about.flipboard.com/tutorials/.  \n \n \nWe'd love to hear what you think of the new Flipboard. Contact our support team using Settings > Help & Feedback. For technical questions or problems, use http://flip.it/support._",
+    "desc_src": "d3d288fa31eb",
+    "desc_en_hash": "a6ccf4923727",
+    "name_src": "3b713b2bde03",
+    "name_en_hash": "3b713b2bde03",
+    "desc": "Flipboard отбирает для вас самые интересные мировые новости. Благодаря этому вы можете получать актуальную и интересную именно для вас информацию. Время, проведенное за чтением познавательных, информативных и вдохновляющих статей, подобранных по вашим интересам, - это время, проведенное не зря! \n \nМиллионы людей по всему миру ежедневно используют удостоенное многочисленных наград приложение Flipboard, в котором собраны новости, популярные статьи и обсуждения, позволяющие вам получить полную картину и с легкостью делиться своими идеями с другими людьми. \n \nЗагрузите приложение, выберите свои интересы, и Flipboard создаст для вас Умный журнал по каждой теме, в котором автоматически будут представлены статьи, видео и твиты. Вам останется только устроиться поудобнее и листать самые актуальные и интересные истории нашего времени. Уделяйте внимание тому, что для вас действительно важно, а не случайным публикациям о жизни людей, которых вы едва знаете. \n \nЕсли вы обнаружите статьи, которые хотите прочитать позже, или которые, по вашему мнению, будут интересны другим людям, используйте +, чтобы добавить их в свои личные журналы. Вы можете собирать контент любого типа для себя, других людей и даже в рамках отдельно взятой группы (например, как команда, семья или друзья). Делитесь своими журналами, чтобы люди со сходными интересами могли найти вас. \n \nЗагрузите Flipboard и начните уже сегодня — это бесплатно! \n \nИСПОЛЬЗУЙТЕ СВОЕ ВРЕМЯ С УМОМ НА FLIPBOARD: \n \n• Читайте статьи Русской службы BBC, The Viilage, Wonderzine, N+1, Inc Russia, Vogue Russia, Harper’s Bazaar Russia, Ведомостей, Sports.ru и многих других издателей со всего мира. \n• Создавайте собственные Умные журналы: объединяйте источники, людей и даже хэштеги в единую тематическую ленту. \n• Используйте Карусель на Главной как личный газетный киоск: вы можете поставить сюда до 9 любимых журналов для быстрого доступа к темам, которые вам интересны. \n• Читайте раздел «Главное за день»: не пропустите важные новости в ежедневном дайджесте. \n• Собирайте материалы, интересные для вас: отбирайте статьи по конкретным темам и добавляйте их в личные журналы. \n• Наслаждайтесь разнообразием Flipboard: у нас есть 26 локализованных изданий, включая версии для Австралии, Бразилии, Турции, Индии и Китая.\n \n \nОставайтесь на связи с Flipboard \nДля получения информации об обновлениях и актуальных статьях из нашего блога, включая рекомендации по использованию Flipboard и интервью с актерами, писателями, музыкантами и многое другое, присоединяйтесь к нам: \nwww.twitter.com/@flipboard_cis \nwww.facebook.com/Flipboard \nhttps://www.linkedin.com/company/flipboard-inc- \n \n \nЧтобы посмотреть видео по использованию Flipboard, перейдите по ссылке https://about.flipboard.com/tutorials/.  \n \n \nМы будем рады узнать, что вы думаете о новом Flipboard. Свяжитесь с нашей службой поддержки, используя меню Настройки > Помощь и обратная связь. Для решения технических вопросов или проблем используйте http://flip.it/support._"
+  },
+  "com.norfello.docscanner": {
+    "author": "Haave Oy",
+    "name_en": "DocScanner",
+    "name_src": "d5eaa4208c74",
+    "name_en_hash": "d5eaa4208c74"
+  },
+  "com.intsig.CamScannerLite": {
+    "name_en": "CamScanner Lite",
+    "name_src": "a3154abdd32e",
+    "name_en_hash": "a3154abdd32e",
+    "desc": "Самое умное приложение сканера.\nНам доверяют более 750 млн. пользователей.\n\nCamScanner превратит ваше устройство в действенный портативный сканер, который автоматически распознает текст (OCR) и поможет вам стать более продуктивным в вашей работе и повседневной жизни.\nСкачайте это приложение сканера бесплатно, чтобы мгновенно сканировать, сохранять и делиться любым документом в форматах PDF, JPG, Word или TXT.\n\nСКАНЕР ДОКУМЕНТОВ\nЭто компактное, но действенное бесплатное приложение сканера незаменимо для студентов и всех, кто занимается малым бизнесом: бухгалтеров, риэлторов, менеджеров или юристов. Сканируйте все, что вам нужно, включая квитанции, контракты, бумажные заметки, факсы, книги, и храните свои сканы в виде многостраничных файлов PDF или JPG.\n\nРАЗЛИЧНЫЕ РЕЖИМЫ СКАНИРОВАНИЯ\n- ID-ДОКУМЕНТ И ПАСПОРТ - режим, специально разработанный для быстрого и удобного сканирования ID-документов.\n- QR-КОД - считывайте любой QR-код камерой вашего устройства.\n- PDF-конвертер: создавайте PDF-файлы на веб-сайте, конвертируйте документы (doc, docx, ppt, pptx) в PDF.\n- Поддерживаемые форматы файлов: pdf, jpg, doc, docx, txt, xls, xlsm, xlsx, csv, ppt, pptm, pptx,\n\nЛЕГКО ДЕЛИТЬСЯ\n- Делитесь файлами для комментов или просмотра в WhatsApp, iMessage, Microsoft Teams.\n- Собирайте комменты от нескольких человек в одном файле онлайн.\n- Ускорьте просмотр документов, отвечая на комменты друг друга.\n- Получайте уведомления об активности для файлов, которыми вы поделились.\n- Делитесь путем вложения в электронной почте или отправляйте ссылки на документы.\n\nИННОВАЦИОННЫЙ PDF-СКАНЕР\n- Сканируйте документы и фотографии в форматы PDF, JPG или TXT\n- С легкостью сканируйте несколько страниц в один документ\n- Выполняйте распознавание текста любого сканируемого объекта с помощью OCR\n- Ставьте свою электронную подпись на документах\n\nУМЕЛЫЙ РЕДАКТОР ДОКУМЕНТОВ И ФАЙЛОВЫЙ МЕНЕДЖЕР \n- Редактируйте сканы с помощью функций цветокоррекции и удаления шума.\n- Используйте файловый менеджер в работе с папками, функции перетаскивания файлов и редактирования документов.\n- Защищайте свои конфиденциальные сканы путем блокировки папок и файлов с помощью PIN-кода.\n \nЛЕГКО ДЕЛИТЬСЯ ДОКУМЕНТАМИ\n- Сканируйте документы и делитесь ими всего в несколько касаний\n- Распечатывайте контракты и счета прямо из приложения сканера\n- Делитесь и загружайте отсканированные документы в облачные сервисы, такие как Dropbox, Google Drive, Evernote, OneDrive.\nС помощью этого безопасного бесплатного приложения сканера, любые отсканированные или отправленные документы хранятся локально на вашем iPhone, и ни мы, ни третьи лица не смогут получить к ним доступ.\n \nНЕОГРАНИЧЕННЫЙ ДОСТУП ПУТЕМ ЧЛЕНСКОЙ ПОДПИСКИ\n- Вы можете подписаться, чтобы получить неограниченный доступ ко всем функциям приложения\n- Подписка оплачивается еженедельно, ежемесячно, ежеквартально или ежегодно по ставке, основанной на плане подписки.\n- Оплата будет сниматься с учетной записи iTunes при подтверждении покупки.\n- Подписка продлевается автоматически, если автоматическое продление не отключено по крайней мере за 24 часа до окончания текущего периода.\n- С аккаунта будет взиматься плата за продление подписки в течение 24 часов до окончания текущего периода. Стоимость зависит от выбранного тарифного плана.\n- Подписками может управлять пользователь, а автоматическое продление можно отключить, перейдя в настройки аккаунта пользователя после покупки.\n- Любая неиспользованная часть бесплатной пробной версии будет аннулирована после того, как пользователь приобретёт подписку.\n\nЧтобы узнать об условиях использования, посетите\nhttps://www.camscanner.com/app/service?language=en-us\nЧтобы ознакомиться с политикой конфиденциальности, посетите https://www.camscanner.com/app/privacy?language=en-us.\n \nМы будем рады услышать ваши отзывы: isupport@camscanner.com\nСледите за нами в Twitter: @CamScanner\nПоставьте нам лайк на Facebook: CamScanner\nСледите за нами в Google+: CamScanner",
+    "author": "INTSIG Information Co., Ltd",
+    "desc_en": "The smartest scanner app.\nWe are trusted by more than 750 million users.\n\nCamScanner turns your device into a powerful portable scanner that does automatic text recognition (OCR) and helps you become more productive in your work and daily life.\nDownload this scanner app for free to instantly scan, save and share any document in PDF, JPG, Word or TXT formats.\n\nDOCUMENT SCANNER\nThis compact but powerful free scanner app is essential for students and anyone involved in small business: accountants, realtors, managers or lawyers. Scan everything you need, including receipts, contracts, paper notes, faxes, books, and store your scans as multi-page PDF or JPG files.\n\nDIFFERENT SCAN MODES\n- ID DOCUMENT AND PASSPORT - a mode specially designed for quick and convenient scanning of ID documents.\n- QR CODE - read any QR code with the camera of your device.\n- PDF Converter: Create PDF files on the website, convert documents (doc, docx, ppt, pptx) to PDF.\n- Supported file formats: pdf, jpg, doc, docx, txt, xls, xlsm, xlsx, csv, ppt, pptm, pptx,\n\nEASY TO SHARE\n- Share files for commenting or viewing on WhatsApp, iMessage, Microsoft Teams.\n- Collect comments from several people in one file online.\n- Speed ​​up your document review by replying to each other's comments.\n- Receive activity notifications for files you've shared.\n- Share via email attachment or send links to documents.\n\nINNOVATIVE PDF SCANNER\n- Scan documents and photos to PDF, JPG or TXT formats\n- Easily scan multiple pages into one document\n- Perform text recognition on any scanned object using OCR\n- Place your electronic signature on documents\n\nSKILLFUL DOCUMENT EDITOR AND FILE MANAGER \n- Edit scans using color correction and noise removal functions.\n- Use the file manager to work with folders, the functions of dragging files and editing documents.\n- Protect your confidential scans by locking folders and files with a PIN code.\n \nEASILY SHARE DOCUMENTS\n- Scan and share documents with just a few taps\n- Print contracts and invoices directly from the scanner app\n- Share and upload scanned documents to cloud services such as Dropbox, Google Drive, Evernote, OneDrive.\nWith this secure, free scanner app, any documents you scan or send are stored locally on your iPhone and neither we nor third parties can access them.\n \nUNLIMITED ACCESS BY MEMBERSHIP SUBSCRIPTION\n- You can subscribe to get unlimited access to all features of the application\n- Subscriptions are billed weekly, monthly, quarterly or annually at a rate based on the subscription plan.\n- Payment will be charged to your iTunes Account at confirmation of purchase.\n- Subscription renews automatically unless auto-renewal is turned off at least 24 hours before the end of the current period.\n- Account will be charged for subscription renewal within 24 hours prior to the end of the current period. The cost depends on the selected tariff plan.\n- Subscriptions may be managed by the user and auto-renewal may be turned off by going to the user's Account Settings after purchase.\n- Any unused portion of a free trial will be forfeited once the user purchases a subscription.\n\nFor terms of use, visit\nhttps://www.camscanner.com/app/service?language=en-us\nTo view the privacy policy, visit https://www.camscanner.com/app/privacy?language=en-us.\n \nWe'd love to hear your feedback: isupport@camscanner.com\nFollow us on Twitter: @CamScanner\nLike us on Facebook: CamScanner\nFollow us on Google+: CamScanner",
+    "desc_src": "1d83b7cbf65a",
+    "desc_en_hash": "017f1fe1b953"
+  },
+  "com.guidedways.2Do": {
+    "author": "Guided Ways Technologies Ltd",
+    "name_en": "2Do",
+    "name_src": "5c4a383f08de",
+    "name_en_hash": "5c4a383f08de"
+  },
+  "com.brid.AwesomeNoteHD": {
+    "author": "BRID",
+    "name_en": "aNote HD",
+    "desc_en": "All new \"Awesome Note 2\"!\n\nNew All-in-One Organizer, Awesome Note 2 is integrated with note and schedule management. \nAnd now it's available!!\n\nWonderful Writing Features\n· It can be used not only for simple notes, but also a rich and wonderful writing tool.\n· Make your notes even more powerful by adding photos, voice recordings and drawings.\n· Easily create journal entries to display feelings, weather or road map information.\n\nSimple, Flexible, and Friendly\n· Generally used as a diary to record daily life, travel notes to write anywhere, photo albums, shopping lists and writing for work or study on any topic.\n\nFor Writing\n· Check your to-do list and manage all your schedules with the calendar.\n· Receive notifications about important events and easily manage anniversaries such as birthdays.\n\nNeat and Stylish Design\n· Create your own style with tastefully designed icons, folders and different note backgrounds.\n\nCapture all the memorable moments, stories, everything in you.\n\n\n[General]\n- Note manage past folders\n- Variety of colors and folder icons\n- App and folder lock (password and Touch ID)\n- Notes and Calendar Search\n- Different type of list view (with thumbnails, list, details, diary, photo view)\n- Support landscape mode\n- No login/network connection required when using the app\n\n\n[Note]\n- Note editing feature to add various attachments\n- Various note backgrounds and fonts\n- Photo Attachment\n- Drawing Attachment\n- Voice Recording Attachment\n- Map Attachment\n- Import current weather information\n- Tags\n- Exchange notes via AirDrop\n\n\n[Schedule Management]\n- ToDo View Controls\n- Calendar View (from major holidays)\n- Natural language processing support (Creating events with specific statements such as \"3:00 meeting\")\n- Important notes notification support\n- Anniversary management\n- D-day management\n- Sync with default iOS calendar and reminders\n- Changing the list of orders\n\n\n[Synchronization]\n- iCloud sync\n- Evernote sync\n- Evernote export\n\n\n\nWe welcome your suggestions, improvements or other requests.\nPlease send it to anote.support@bridworks.com. \nThanks for helping us make Awesome Note 2 better.",
+    "desc_src": "1acd23827ace",
+    "desc_en_hash": "1a6d25068552",
+    "name_src": "8f46b072f102",
+    "name_en_hash": "8f46b072f102",
+    "desc": "Полностью новый \"Awesome Note 2\"!\n\nНовый Все-в-одном Организатор, Awesome Note 2 интегрирован с запиской и управление расписанием. \nА теперь он доступен!!\n\nЗамечательные Написание Особенности\n· Он может быть использован не только для простых заметок, но также богатые и замечательный инструмент для написания.\n· Сделайте заметки еще более мощным, чтобы добавить фотографии, записи голоса и рисунки.\n· Легко создавать дневниковые записи чтобы отобразить чувство, погоде или дорожную карту информации.\n\nПростой, Гибкий, и Дружелюбный\n· Вообще использовать в качестве дневника для записи повседневной жизни, путевые заметки, чтобы написать в любом месте, фотоальбомы, списки покупок и запись для работы или учебы в любой теме.\n\nЗа Письменности\n· Проверьте списком дел и управлять все графики с календарем.\n· Получать уведомления о важных событиях и легко управлять юбилеи таких как дни рождения.\n\nАккуратный и Стильный Дизайн\n· Создайте свой собственный стиль с вкусом оформленных иконок, папок и различных нота фон.\n\nЗахват все памятные моменты, рассказы, подряд все в вас.\n\n\n[Генерал ]\n- Примечание управлять мимо папок\n- Разнообразие цветов и папок иконки\n- Приложение, а замок папки (пароль и Touch ID)\n- Примечания и календарь Поиск\n- Различные тип представления списка (с миниатюрами, список, детали, дневник, фото вид)\n- Поддержка режима пейзаж\n- Не требуется Войти / подключение к сети при использовании приложения\n\n\n[Примечание]\n- Примечание функцию редактирования, чтобы добавить различные вложения\n- Различные фоны отметить и шрифты\n- Фотография Вложение\n- Рисование Вложение\n- Запись голоса Вложение\n- Карте Вложение\n- Импорт текущую информацию о погоде\n- Теги\n- Обмен нотами по AirDrop\n\n\n[Управление Расписанием]\n- Управления ToDo Вид\n- Календарь Просмотр (с главных праздников)\n- Поддержка обработки естественного языка (Создание событий с определенными заявлениями, такими как \"3:00 собрание\")\n- Важные замечания поддержка уведомлений\n- Годовщина управление\n- D-день управление\n- Синхронизация с умолчанию iOS календарь и напоминания\n- Изменение списка заказов\n\n\n[Синхронизация]\n- iCloud sync\n- Evernote sync\n- Экспорт Evernote\n\n\n\nМы приветствуем ваши предложения, пожелания по улучшению или другие запросы.\nПожалуйста, отправьте его в anote.support@bridworks.com. \nСпасибо за помощь нам сделать Awesome Note 2 лучше."
+  }
+}
