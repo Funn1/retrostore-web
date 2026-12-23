@@ -157,7 +157,12 @@
     "name_en": "Short Life",
     "name_src": "04ac8430598c",
     "name_en_hash": "04ac8430598c",
-    "author": "gametornado"
+    "author": "gametornado",
+    "desc_en": "Short Life - Is a clone of the well-known game Happy Wheels—only this time, instead of using a vehicle, you’re moving around on your own two feet. The game features 40 levels, where a single misstep will lead to your brutal death.",
+    "desc_src": "997c42f06409",
+    "desc_en_hash": "828c2327f231",
+    "desc": "Short Life - копия всеми известного Happy Wheels, только теперь вы передвигаетесь не на транспорте, а на своих двоих. В игре вас ждет 40 уровней, в которых любой неверный шаг станет вашей жестокой смертью.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1pE8TrP-U16eXu6kUtHYuxvssCC_iCN8c&export=download&confirm=t"
   },
   "com.agilebits.onepassword-ios": {
     "author": "AgileBits Inc.",
@@ -272,40 +277,146 @@
   "com.nordcurrent.MurderInAlps": {
     "name_en": "Murder in Alps",
     "name_src": "9e83322255a1",
-    "name_en_hash": "9e83322255a1"
+    "name_en_hash": "9e83322255a1",
+    "desc_en": "Murder in the Alps – Investigate a mysterious crime like a detective! Solve riddles and puzzles!",
+    "desc_src": "7ffa350ca93e",
+    "desc_en_hash": "6aa79d70cc9e",
+    "desc": "Murder in Alps - Расследуй таинственное преступление как детектив! Решай загадки и головоломки!",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1DYArY8FfXZ0KrMKsf87FVLMc8bIAh0Tb&export=download&confirm=t"
   },
   "com.ubisoft.assassin.identity": {
-    "name_en": "AC Identity",
-    "name_src": "f9f1dd206b83",
-    "name_en_hash": "f9f1dd206b83"
+    "name_en": "Assassin's Creed Identity Offline",
+    "name_src": "e14528f49419",
+    "name_en_hash": "e14528f49419",
+    "desc_en": "Assassin's Creed Identity Offline – A specially ported version for iOS 6. The game has been completely decoupled from the network and runs on a custom local server featuring non-original missions.",
+    "desc_src": "4ea14acc2bb3",
+    "desc_en_hash": "052b89693f5e",
+    "desc": "Assassin's Creed Identity Offline - Специальная портированная версия на iOS 6. Игра полностью отвязана от сети и работает на кастомном локальном сервере с неоригинальными миссиями.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=18H2x0uRgeOaw2gDm3_4hUV3nCR-sQXhf&export=download&confirm=t"
   },
   "com.gameloft.AmazingSpiderMan2": {
-    "name_en": "AmazingSpiderMan2",
-    "name_src": "2719bb57d0ff",
-    "name_en_hash": "2719bb57d0ff"
+    "name_en": "Amazing Spider Man 2",
+    "name_src": "3f1cde15643e",
+    "name_en_hash": "3f1cde15643e",
+    "desc_en": "The Amazing Spider-Man 2 – Become Spider-Man and save New York from gang wars and the villain Electro in this action-packed, open-world game. Explore six districts of Manhattan, swing through the city on your webs, scale buildings, and engage in combat both on the ground and in the air.",
+    "desc_src": "70374694eea4",
+    "desc_en_hash": "406a0b57460b",
+    "desc": "The Amazing Spider-Man 2 - Станьте Человеком-Пауком и спасите Нью-Йорк от гангстерских войн и злодея Электро в динамичной игре с открытым миром. Исследуйте шесть районов Манхэттена, перемещайтесь по городу на паутине, забирайтесь на здания и сражайтесь на земле и в воздухе.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1Wcn_y5Ke3SCck57baAduyz8THwAP9h9O&export=download&confirm=t"
   },
   "com.optimus.EncounterForce": {
     "name_en": "Encounter Force",
     "name_src": "4aca5995dc90",
     "name_en_hash": "4aca5995dc90",
-    "author": "Optimus Irb"
+    "author": "Optimus Irb",
+    "desc_en": "Encounter Force - Is an advanced first-person shooter featuring stunning graphics and dynamic gameplay. The game offers a team-based mode in which players battle enemies, navigate around mines, and confront dangerous targets. With a wide array of weapons and equipment at their disposal, players must overcome obstacles, crack codes, and disable lasers as they work to complete their missions.",
+    "desc_src": "fc293eb2a967",
+    "desc_en_hash": "94e08a3f6881",
+    "desc": "Encounter Force — продвинутый шутер от первого лица с потрясающей графикой и динамичным геймплеем. Игра предлагает командный режим, где игроки сражаются с врагами, минами и опасными целями. Благодаря разнообразному оружию и оборудованию, игрокам предстоит преодолевать препятствия, взламывать коды и обезвреживать лазеры на пути к выполнению миссий.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1pC-ikJ19ltnAA-OQgLK2gbSlqXWHDgD6&export=download&confirm=t"
   },
   "com.chillingo.predators": {
     "name_en": "PREDATORS",
     "name_src": "88e034382480",
     "name_en_hash": "88e034382480",
-    "author": "Chillingo Ltd"
+    "author": "Chillingo Ltd",
+    "desc_en": "PREDATORS - An official mobile game based on the film Predators, developed by Angry Mob Games. Players control a Predator equipped with infrared vision and razor-sharp claws, battling through 31 levels of action-packed gameplay.",
+    "desc_src": "2515b6fd0d41",
+    "desc_en_hash": "4acfa102c700",
+    "desc": "PREDATORS - Официальная мобильная игра по фильму «Хищники», разработанная студией Angry Mob Games. Игрок управляет хищником с инфракрасным зрением и острыми когтями, сражаясь в экшене на протяжении 31 уровня.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1OXL4VcfilHE715X2fj8PcfBkLsH6jd1R&export=download&confirm=t"
   },
   "pinterest": {
     "name_en": "Pinterest",
     "name_src": "a45a7994973a",
     "name_en_hash": "a45a7994973a",
-    "author": "Pinterest"
+    "author": "Pinterest",
+    "desc_en": "Pinterest - Is a place of endless possibilities.",
+    "desc_src": "c2f3221b5e30",
+    "desc_en_hash": "02bfdfa8a021",
+    "desc": "Pinterest - это место бесконечных возможностей.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1kYymjZuNYsNU0yxTyvbnYFJGE1k1LYhR&export=download&confirm=t"
   },
   "com.block21.minautgifter": {
-    "name_en": "Mina utgifter",
-    "name_src": "65f4c6f6cdda",
-    "name_en_hash": "65f4c6f6cdda",
-    "author": "Block21 AB"
+    "name_en": "Mina Utgifter",
+    "name_src": "2721f76814e2",
+    "name_en_hash": "2721f76814e2",
+    "author": "Block21 AB",
+    "desc_en": "Mina Utgifter - Is an iPhone app that helps you keep track of your expenses. It allows you to clearly record your spending, analyze it, and plan your budget.",
+    "desc_src": "41bbbdd8e6eb",
+    "desc_en_hash": "f8f12a106fc2",
+    "desc": "Mina Utgifter — это приложение для iPhone, которое помогает вести учёт расходов. Оно позволяет наглядно фиксировать траты, анализировать их и планировать бюджет.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1UyY-17wd5I-IwET9CRLg4ZbMHPgiJ_8C&export=download&confirm=t"
+  },
+  "org.legacyios.happywheels.content127": {
+    "name_en": "Happy Wheels+",
+    "name_src": "fa6855209c82",
+    "name_en_hash": "fa6855209c82"
+  },
+  "com.duellogames.islashhd": {
+    "name_en": "iSlash HD",
+    "name_src": "f7f41fc1fb96",
+    "name_en_hash": "f7f41fc1fb96",
+    "author": "Duello Iletisim Hizmetleri A.S."
+  },
+  "com.bakumens.isbowling2": {
+    "name_en": "iShufBowling2",
+    "name_src": "3b2b085684a9",
+    "name_en_hash": "3b2b085684a9"
+  },
+  "biz.gogames.ipirate": {
+    "name_en": "iPirate",
+    "name_src": "3095ad1e37dc",
+    "name_en_hash": "3095ad1e37dc",
+    "author": "Dmitry Lukash"
+  },
+  "com.alife.isinku": {
+    "name_en": "iSink U",
+    "name_src": "dc50e24f5667",
+    "name_en_hash": "dc50e24f5667",
+    "author": "Artificial Life, Inc."
+  },
+  "com.igrayscale.screwhdp": {
+    "name_en": "the Sheep",
+    "name_src": "9da3974a11b1",
+    "name_en_hash": "9da3974a11b1"
+  },
+  "com.hypah.io.slither": {
+    "name_en": "slither.io",
+    "name_src": "2d4609f2626f",
+    "name_en_hash": "2d4609f2626f"
+  },
+  "org.legacyios.sevenhumans": {
+    "name_en": "7 Billion Humans",
+    "name_src": "61fcc0aa0c8f",
+    "name_en_hash": "61fcc0aa0c8f"
+  },
+  "com.tomorrowcorporation.humanresourcemachine": {
+    "name_en": "Human Resource Machine",
+    "name_src": "a1f3ce993909",
+    "name_en_hash": "a1f3ce993909"
+  },
+  "com.TomorrowCorporation.LittleInferno": {
+    "name_en": "Little Inferno",
+    "name_src": "a2874b9ed99e",
+    "name_en_hash": "a2874b9ed99e"
+  },
+  "com.chairentertainment.birthright": {
+    "name_en": "Infinity Blade",
+    "name_src": "ee5ec8b1c8d5",
+    "name_en_hash": "ee5ec8b1c8d5",
+    "author": "Epic Games"
+  },
+  "com.chairentertainment.IB3": {
+    "name_en": "InfinityBlade3",
+    "name_src": "2331c7a61575",
+    "name_en_hash": "2331c7a61575",
+    "author": "Epic Games"
+  },
+  "com.chairentertainment.IB2": {
+    "name_en": "InfinityBlade2",
+    "name_src": "f774ece4f4cc",
+    "name_en_hash": "f774ece4f4cc",
+    "author": "Epic Games"
   }
 }
