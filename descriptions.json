@@ -80,7 +80,12 @@
     "name_en": "Shiro",
     "name_src": "2bfaa56df9bb",
     "name_en_hash": "2bfaa56df9bb",
-    "author": "sqmrak"
+    "author": "sqmrak",
+    "desc_en": "An open-source, native network client for Apple devices running iOS 5 or later. It uses Cloudflare WARP to connect the entire device.",
+    "desc_src": "dfb5bd6120de",
+    "desc_en_hash": "50e489c4f2eb",
+    "desc": "Нативный сетевой клиент с открытым исходным кодом для устройств Apple на iOS 5 и новее. Использует Cloudflare WARP для подключения всего устройства.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1SvUPflzDI0NqsQ-i2ZmhH8Xu3j9DgjnY&export=download&confirm=t"
   },
   "com.sqmrak.exteria": {
     "debUrl": "https://drive.usercontent.google.com/download?id=19zUWCPMQ8LTirkWxK6i7uWhTlVOmG65H&export=download&confirm=t",
@@ -180,48 +185,127 @@
   "com.sqmrak.rewind": {
     "name_en": "Rewind",
     "name_src": "f7b6a2535217",
-    "name_en_hash": "f7b6a2535217"
+    "name_en_hash": "f7b6a2535217",
+    "desc_en": "An unofficial, lightweight YouTube Music client for Apple devices, compatible with iOS 5 and later. It features a home screen with curated collections, search by mood or genre, a library, listening history, playlists, offline downloads, a playback queue, song lyrics, and recommendations for similar tracks. It also supports Google login via QR code, giving you access to your account’s liked songs and playlists.",
+    "desc_src": "e3f11018f4f5",
+    "desc_en_hash": "4bfad13b9405",
+    "desc": "Нефоциальный легкий клиент YouTube Music для устройств Apple, работающий на iOS от 5 и выше. В нём есть главная с подборками, поиск по настроениям и жанрам, библиотека, история, плейлисты и офлайн-загрузки, очередь, тексты песен и похожие треки, а также вход через Google по QR-коду с лайками и плейлистами аккаунта.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1obqbCipMxqdpNhSXC-4qyyprlxyrp5WW&export=download&confirm=t"
   },
   "com.sashok.vkvlegacy": {
     "author": "VKV Legacy",
     "name_en": "VKV Legacy",
     "name_src": "cb2f47c4aa24",
-    "name_en_hash": "cb2f47c4aa24"
+    "name_en_hash": "cb2f47c4aa24",
+    "desc_en": "An unofficial VK Video client for iPhone, iPad, and iPod touch running iOS 5–6, designed in the style of apps from 2012–2013.",
+    "desc_src": "74d283ca887a",
+    "desc_en_hash": "c74dca0dc813",
+    "desc": "Неофициальный клиент VK Видео для iPhone, iPad и iPod touch на iOS 5–6 в стиле приложений 2012–2013 годов.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1s1LSXTmKz5kKUnsC2J_3tBPy8HbDDDZu&export=download&confirm=t"
   },
   "com.flipboard.flipboard-ipad": {
     "author": "Flipboard Inc.",
     "name_en": "Flipboard",
     "name_src": "3b713b2bde03",
-    "name_en_hash": "3b713b2bde03"
+    "name_en_hash": "3b713b2bde03",
+    "desc_en": "Flipboard curates the most interesting news from around the world for you. This allows you to stay up to date with information that is relevant and engaging specifically to you.",
+    "desc_src": "c5831547a12e",
+    "desc_en_hash": "c4cfc685f80b",
+    "desc": "Flipboard отбирает для вас самые интересные мировые новости. Благодаря этому вы можете получать актуальную и интересную именно для вас информацию.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1UcT2Uw8x89yKK-97oa4BpZ3PlDD1g0Qg&export=download&confirm=t"
   },
   "com.norfello.docscanner": {
     "author": "Haave Oy",
     "name_en": "DocScanner",
     "name_src": "d5eaa4208c74",
-    "name_en_hash": "d5eaa4208c74"
+    "name_en_hash": "d5eaa4208c74",
+    "desc_en": "DocScanner is an application that instantly converts paper documents into digital PDF files simply by taking a photo. It allows you to scan any document—such as business cards, receipts, magazines, books, or content on a whiteboard—directly using your device’s camera, delivering high-quality images comparable to those produced by a professional flatbed scanner.",
+    "desc_src": "b674c70227da",
+    "desc_en_hash": "13a3866db107",
+    "desc": "DocScanner — приложение для мгновенного превращения бумажных документов в цифровые файлы формата PDF простым фотографированием. Оно позволяет мгновенно сканировать любые документы, бизнес-карты, квитанции, журналы, книги и белые доски прямо с камеры устройства, обеспечивая высокое качество изображений, сравнимое с профессиональным планшетным сканером.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1LDbIEfYmsi5dPT0Swx3JX49LU8ctBOcT&export=download&confirm=t"
   },
   "com.intsig.CamScannerLite": {
     "name_en": "CamScanner Lite",
     "name_src": "a3154abdd32e",
     "name_en_hash": "a3154abdd32e",
-    "author": "INTSIG Information Co., Ltd"
+    "author": "INTSIG Information Co., Ltd",
+    "desc_en": "CamScanner is a multifunctional application for scanning documents and photographs that allows you to save them in various formats (PDF, JPG, Word, TXT), automatically recognize text (OCR), edit files using filters and noise removal, create electronic signatures, share documents via messaging apps and cloud services, send files by email, or print them directly from the app.",
+    "desc_src": "55add18e13a4",
+    "desc_en_hash": "0c4dcf488abf",
+    "desc": "CamScanner — многофункциональное приложение для сканирования документов и фотографий, позволяющее сохранять их в различных форматах (PDF, JPG, Word, TXT), распознавать текст автоматически (OCR), редактировать файлы с помощью фильтров и удалять шум, создавать электронные подписи, обмениваться документами через мессенджеры и облачные сервисы, отправлять файлы по электронной почте или печатать прямо из приложения.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1Mv-y5kzK1BoIhprwfvRIRjXF7MevvFlB&export=download&confirm=t"
   },
   "com.guidedways.2Do": {
     "author": "Guided Ways Technologies Ltd",
     "name_en": "2Do",
     "name_src": "5c4a383f08de",
-    "name_en_hash": "5c4a383f08de"
+    "name_en_hash": "5c4a383f08de",
+    "desc_en": "The 2Do app is a convenient tool for managing tasks and to-do lists, allowing you to organize personal affairs in a simple and flexible way.",
+    "desc_src": "3b23d828b2ad",
+    "desc_en_hash": "b0df1bb5bc73",
+    "desc": "Приложение 2Do представляет собой удобный инструмент управления задачами и списками дел, позволяющий организовать личные дела простым и гибким способом.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1g6NWchpm7EUu0Bk3-n19lA_nUom0J_g1&export=download&confirm=t"
   },
   "com.brid.AwesomeNoteHD": {
     "author": "BRID",
     "name_en": "aNote HD",
     "name_src": "8f46b072f102",
-    "name_en_hash": "8f46b072f102"
+    "name_en_hash": "8f46b072f102",
+    "desc_en": "App is a multifunctional note-taking and planning program that integrates calendar management and reminders.",
+    "desc_src": "01ffe0bd90fe",
+    "desc_en_hash": "34f15fb4abbc",
+    "desc": "Приложение представляет собой многофункциональную программу для ведения заметок и планирования, объединяющую управление календарем и напоминаниями.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1s4pOlZBFNWpCS0Y2rKsTnfoQIwD8fCYV&export=download&confirm=t"
   },
   "com.senko.app.tunnel": {
     "name_en": "Senko VPN",
     "name_src": "676c21625c22",
     "name_en_hash": "676c21625c22",
-    "author": "sqmrak"
+    "author": "sqmrak",
+    "desc_en": "An open-source, native network client for Apple devices running iOS 4.3–16. It supports modern connection protocols, including VLESS, VMess, Hysteria2, AmneziaWG, SOCKS5, and HTTP(S).",
+    "desc_src": "f9dd56ad83c9",
+    "desc_en_hash": "753090ebcfde",
+    "desc": "Нативный сетевой клиент с открытым исходным кодом для устройств Apple на iOS 4.3–16. Поддерживает современные протоколы подключения, включая VLESS, VMess, Hysteria2, AmneziaWG, SOCKS5 и HTTP(S).",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1fkSVb_tXya8-GCNi5UWnapRn2tIWZBuh&export=download&confirm=t"
+  },
+  "com.nordcurrent.MurderInAlps": {
+    "name_en": "Murder in Alps",
+    "name_src": "9e83322255a1",
+    "name_en_hash": "9e83322255a1"
+  },
+  "com.ubisoft.assassin.identity": {
+    "name_en": "AC Identity",
+    "name_src": "f9f1dd206b83",
+    "name_en_hash": "f9f1dd206b83"
+  },
+  "com.gameloft.AmazingSpiderMan2": {
+    "name_en": "AmazingSpiderMan2",
+    "name_src": "2719bb57d0ff",
+    "name_en_hash": "2719bb57d0ff"
+  },
+  "com.optimus.EncounterForce": {
+    "name_en": "Encounter Force",
+    "name_src": "4aca5995dc90",
+    "name_en_hash": "4aca5995dc90",
+    "author": "Optimus Irb"
+  },
+  "com.chillingo.predators": {
+    "name_en": "PREDATORS",
+    "name_src": "88e034382480",
+    "name_en_hash": "88e034382480",
+    "author": "Chillingo Ltd"
+  },
+  "pinterest": {
+    "name_en": "Pinterest",
+    "name_src": "a45a7994973a",
+    "name_en_hash": "a45a7994973a",
+    "author": "Pinterest"
+  },
+  "com.block21.minautgifter": {
+    "name_en": "Mina utgifter",
+    "name_src": "65f4c6f6cdda",
+    "name_en_hash": "65f4c6f6cdda",
+    "author": "Block21 AB"
   }
 }
