@@ -174,7 +174,12 @@
     "author": "MoboTap Inc.",
     "name_en": "Dolphin",
     "name_src": "b352a36f62c2",
-    "name_en_hash": "b352a36f62c2"
+    "name_en_hash": "b352a36f62c2",
+    "desc_en": "Dolphin Browser - is a free mobile browser app with an intuitive interface and modern features.",
+    "desc_src": "390446ac2b7f",
+    "desc_en_hash": "a26a0927b555",
+    "desc": "Dolphin Browser — бесплатное приложение для мобильного браузера с интуитивно понятным интерфейсом и современными функциями.",
+    "debUrl": "https://drive.google.com/file/d/1HxgHV9mWJwXeafFfgOZ7-QcO6VQWvY7r/view?usp=drive_link"
   },
   "com.getdropbox.Dropbox": {
     "name_en": "Dropbox",
@@ -288,98 +293,133 @@
     "name_en": "Assassin's Creed Identity Offline",
     "name_src": "e14528f49419",
     "name_en_hash": "e14528f49419",
-    "desc_en": "Assassin's Creed Identity Offline – A specially ported version for iOS 6. The game has been completely decoupled from the network and runs on a custom local server featuring non-original missions.",
-    "desc_src": "4ea14acc2bb3",
-    "desc_en_hash": "052b89693f5e",
-    "desc": "Assassin's Creed Identity Offline - Специальная портированная версия на iOS 6. Игра полностью отвязана от сети и работает на кастомном локальном сервере с неоригинальными миссиями.",
+    "desc_en": "Assassin's Creed Identity Offline is a special ported version to iOS 6. The game is completely disconnected from the network and runs on a custom local server with non-original missions.",
+    "desc_src": "f8b0b7745c75",
+    "desc_en_hash": "cc9697cf2668",
+    "desc": "Assassin's Creed Identity Offline - специальная портированная версия на iOS 6. Игра полностью отвязана от сети и работает на кастомном локальном сервере с неоригинальными миссиями.",
     "debUrl": "https://drive.usercontent.google.com/download?id=18H2x0uRgeOaw2gDm3_4hUV3nCR-sQXhf&export=download&confirm=t"
   },
   "com.gameloft.AmazingSpiderMan2": {
     "name_en": "Amazing Spider Man 2",
     "name_src": "3f1cde15643e",
     "name_en_hash": "3f1cde15643e",
-    "desc_en": "The Amazing Spider-Man 2 – Become Spider-Man and save New York from gang wars and the villain Electro in this action-packed, open-world game. Explore six districts of Manhattan, swing through the city on your webs, scale buildings, and engage in combat both on the ground and in the air.",
+    "desc_en": "The Amazing Spider-Man 2 – become Spider-Man and save New York from gang wars and the villain Electro in this action-packed, open-world game. Explore six districts of Manhattan, swing through the city on your webs, scale buildings, and engage in combat both on the ground and in the air.",
     "desc_src": "70374694eea4",
     "desc_en_hash": "406a0b57460b",
     "desc": "The Amazing Spider-Man 2 - Станьте Человеком-Пауком и спасите Нью-Йорк от гангстерских войн и злодея Электро в динамичной игре с открытым миром. Исследуйте шесть районов Манхэттена, перемещайтесь по городу на паутине, забирайтесь на здания и сражайтесь на земле и в воздухе.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1Wcn_y5Ke3SCck57baAduyz8THwAP9h9O&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1Wcn_y5Ke3SCck57baAduyz8THwAP9h9O&export=download&confirm=t",
+    "desc_en_manual": true
   },
   "com.optimus.EncounterForce": {
     "name_en": "Encounter Force",
     "name_src": "4aca5995dc90",
     "name_en_hash": "4aca5995dc90",
     "author": "Optimus Irb",
-    "desc_en": "Encounter Force - Is an advanced first-person shooter featuring stunning graphics and dynamic gameplay. The game offers a team-based mode in which players battle enemies, navigate around mines, and confront dangerous targets. With a wide array of weapons and equipment at their disposal, players must overcome obstacles, crack codes, and disable lasers as they work to complete their missions.",
+    "desc_en": "Encounter Force - is an advanced first-person shooter featuring stunning graphics and dynamic gameplay. The game offers a team-based mode in which players battle enemies, navigate around mines, and confront dangerous targets. With a wide array of weapons and equipment at their disposal, players must overcome obstacles, crack codes, and disable lasers as they work to complete their missions.",
     "desc_src": "fc293eb2a967",
     "desc_en_hash": "94e08a3f6881",
     "desc": "Encounter Force — продвинутый шутер от первого лица с потрясающей графикой и динамичным геймплеем. Игра предлагает командный режим, где игроки сражаются с врагами, минами и опасными целями. Благодаря разнообразному оружию и оборудованию, игрокам предстоит преодолевать препятствия, взламывать коды и обезвреживать лазеры на пути к выполнению миссий.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1pC-ikJ19ltnAA-OQgLK2gbSlqXWHDgD6&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1pC-ikJ19ltnAA-OQgLK2gbSlqXWHDgD6&export=download&confirm=t",
+    "desc_en_manual": true
   },
   "com.chillingo.predators": {
     "name_en": "PREDATORS",
     "name_src": "88e034382480",
     "name_en_hash": "88e034382480",
     "author": "Chillingo Ltd",
-    "desc_en": "PREDATORS - An official mobile game based on the film Predators, developed by Angry Mob Games. Players control a Predator equipped with infrared vision and razor-sharp claws, battling through 31 levels of action-packed gameplay.",
+    "desc_en": "PREDATORS - an official mobile game based on the film Predators, developed by Angry Mob Games. Players control a Predator equipped with infrared vision and razor-sharp claws, battling through 31 levels of action-packed gameplay.",
     "desc_src": "2515b6fd0d41",
     "desc_en_hash": "4acfa102c700",
     "desc": "PREDATORS - Официальная мобильная игра по фильму «Хищники», разработанная студией Angry Mob Games. Игрок управляет хищником с инфракрасным зрением и острыми когтями, сражаясь в экшене на протяжении 31 уровня.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1OXL4VcfilHE715X2fj8PcfBkLsH6jd1R&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1OXL4VcfilHE715X2fj8PcfBkLsH6jd1R&export=download&confirm=t",
+    "desc_en_manual": true
   },
   "pinterest": {
     "name_en": "Pinterest",
     "name_src": "a45a7994973a",
     "name_en_hash": "a45a7994973a",
     "author": "Pinterest",
-    "desc_en": "Pinterest - Is a place of endless possibilities.",
+    "desc_en": "Pinterest - is a place of endless possibilities.",
     "desc_src": "c2f3221b5e30",
     "desc_en_hash": "02bfdfa8a021",
     "desc": "Pinterest - это место бесконечных возможностей.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1kYymjZuNYsNU0yxTyvbnYFJGE1k1LYhR&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1kYymjZuNYsNU0yxTyvbnYFJGE1k1LYhR&export=download&confirm=t",
+    "desc_en_manual": true
   },
   "com.block21.minautgifter": {
     "name_en": "Mina Utgifter",
     "name_src": "2721f76814e2",
     "name_en_hash": "2721f76814e2",
     "author": "Block21 AB",
-    "desc_en": "Mina Utgifter - Is an iPhone app that helps you keep track of your expenses. It allows you to clearly record your spending, analyze it, and plan your budget.",
+    "desc_en": "Mina Utgifter - is an iPhone app that helps you keep track of your expenses. It allows you to clearly record your spending, analyze it, and plan your budget.",
     "desc_src": "41bbbdd8e6eb",
     "desc_en_hash": "f8f12a106fc2",
     "desc": "Mina Utgifter — это приложение для iPhone, которое помогает вести учёт расходов. Оно позволяет наглядно фиксировать траты, анализировать их и планировать бюджет.",
-    "debUrl": "https://drive.usercontent.google.com/download?id=1UyY-17wd5I-IwET9CRLg4ZbMHPgiJ_8C&export=download&confirm=t"
+    "debUrl": "https://drive.usercontent.google.com/download?id=1UyY-17wd5I-IwET9CRLg4ZbMHPgiJ_8C&export=download&confirm=t",
+    "desc_en_manual": true
   },
   "org.legacyios.happywheels.content127": {
     "name_en": "Happy Wheels+",
     "name_src": "fa6855209c82",
-    "name_en_hash": "fa6855209c82"
+    "name_en_hash": "fa6855209c82",
+    "desc_en": "Happy Wheels - is a side-scrolling, physics-based game in which you must navigate through obstacles while controlling a variety of eccentric characters—such as a guy on a pogo stick or a businessman on a personal transporter.",
+    "desc_src": "2d1847c76bcb",
+    "desc_en_hash": "eb5b73f8afe8",
+    "desc": "Happy Wheels — это игра с боковой прокруткой и физическим движком, где вам предстоит проходить препятствия, управляя разными необычными гонщиками, такими как парень на слаломном прыгунке и бизнесмен на персональном транспортере.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1-MIkoAz6mBL2kzm4mZvsQ8ml80zleOlv&export=download&confirm=t"
   },
   "com.duellogames.islashhd": {
     "name_en": "iSlash HD",
     "name_src": "f7f41fc1fb96",
     "name_en_hash": "f7f41fc1fb96",
-    "author": "Duello Iletisim Hizmetleri A.S."
+    "author": "Duello Iletisim Hizmetleri A.S.",
+    "desc_en": "iSlash - is an addictive slicing puzzle game in which you use your finger as a weapon to make cuts and clear levels. The game features 240 unique levels where you must slice away large portions of a shape while avoiding dangerous ninja stars—some of which are fast, ghostly, or even lethal.",
+    "desc_src": "df15a61f78f1",
+    "desc_en_hash": "006452e7d7e8",
+    "desc": "iSlash — это захватывающая головоломка с разрезанием, в которой вы используете палец как оружие, чтобы проводить срезы и проходить уровни. В игре представлено 240 уникальных уровней, где нужно уничтожать большую часть игровой фигуры, избегая при этом опасных звезд-ниндзя, которые бывают быстрыми, призрачными и смертельно опасными.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1ko2ct4Q5Q5U_UJk7bYXzX0IoX6LJfAxJ&export=download&confirm=t"
   },
   "com.bakumens.isbowling2": {
-    "name_en": "iShufBowling2",
-    "name_src": "3b2b085684a9",
-    "name_en_hash": "3b2b085684a9"
+    "name_en": "iShuf Bowling 2",
+    "name_src": "e9fc6ccc5622",
+    "name_en_hash": "e9fc6ccc5622",
+    "desc_en": "iShuffle Bowling 2 - is an engaging sports-themed puzzle game featuring high-resolution 3D graphics.",
+    "desc_src": "0058a8f3a0e3",
+    "desc_en_hash": "e9ca4888361a",
+    "desc": "iShuffle Bowling 2 — это увлекательная головоломка-пазл в жанре спортивного боулинга, выполненная в 3D графике высокого разрешения.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1IV6glJWxRJWgcOD3h50jqa0omZBsURf6&export=download&confirm=t"
   },
   "biz.gogames.ipirate": {
     "name_en": "iPirate",
     "name_src": "3095ad1e37dc",
     "name_en_hash": "3095ad1e37dc",
-    "author": "Dmitry Lukash"
+    "author": "Dmitry Lukash",
+    "desc_en": "A pirate-themed action game in which the player controls a ship, battling enemies and defending their vessel from attacks. The action unfolds in vibrant, colorful settings—by day and by night—featuring detailed graphics of both ships and enemies.",
+    "desc_src": "2cc13086f6e7",
+    "desc_en_hash": "92dc3af6572f",
+    "desc": "Пиратская экшен-игра, где игрок управляет кораблём, сражаясь с врагами и защищая своё судно от атак. Действие происходит в ярких красочных декорациях днём и ночью, с детализированной графикой кораблей и врагов.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1eZo0KXDiZRFyzYxQg71uGROjmIrmoX6U&export=download&confirm=t"
   },
   "com.alife.isinku": {
     "name_en": "iSink U",
     "name_src": "dc50e24f5667",
     "name_en_hash": "dc50e24f5667",
-    "author": "Artificial Life, Inc."
+    "author": "Artificial Life, Inc.",
+    "desc_en": "iSink U - is a strategy game based on the classic naval battle concept, in which the player commands a fleet consisting of four ships and a submarine, all equipped with various types of weaponry.",
+    "desc_src": "0938b116d715",
+    "desc_en_hash": "486ac0bbab2b",
+    "desc": "iSink U — стратегическая игра, основанная на классической морской битве, где игрок командует флотилией из четырёх кораблей и подводной лодки, оснащённых различными видами вооружений.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1Vm9VpUGnAwQ7zbNxhNgSVS-meJ38xopt&export=download&confirm=t"
   },
   "com.igrayscale.screwhdp": {
     "name_en": "the Sheep",
     "name_src": "9da3974a11b1",
-    "name_en_hash": "9da3974a11b1"
+    "name_en_hash": "9da3974a11b1",
+    "desc_en": "An unusual adventure game in which players control three different sheep: little Katty, who can squeeze into narrow spaces; tall Justine, who can jump high and far; and large Samantha, who can move heavy objects.",
+    "desc_src": "45b46c4b719b",
+    "desc_en_hash": "f0bf63d72c36",
+    "desc": "Необычная приключенческая игра, где игрокам предстоит управлять тремя разными овечками — маленькой Катти, способной пролезть в узкие места, высокой Джустин, умеющей прыгать высоко и далеко, и крупной Самантой, перемещающей тяжёлые предметы.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1ydV0_0kyVp0jqL7XrL_s-MGJXIndJ1d4&export=download&confirm=t"
   },
   "com.hypah.io.slither": {
     "name_en": "slither.io",
@@ -389,34 +429,152 @@
   "org.legacyios.sevenhumans": {
     "name_en": "7 Billion Humans",
     "name_src": "61fcc0aa0c8f",
-    "name_en_hash": "61fcc0aa0c8f"
+    "name_en_hash": "61fcc0aa0c8f",
+    "desc_en": "7 Billion Humans - is an engaging follow-up to the award-winning Human Resource Machine, in which you must automate swarms of office workers to solve puzzles within your very own parallel-processing computer.",
+    "desc_src": "134617a9aa83",
+    "desc_en_hash": "63ad8be76f38",
+    "desc": "7 Billion Humans — захватывающее продолжение награжденной Human Resource Machine, где вам предстоит автоматизировать толпы офисных работников для решения головоломок в вашем собственном распараллеленном компьютере.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1Pd3OyWKtrLOb2Ljt7bduQXPzYCi7g9NP&export=download&confirm=t"
   },
   "com.tomorrowcorporation.humanresourcemachine": {
     "name_en": "Human Resource Machine",
     "name_src": "a1f3ce993909",
-    "name_en_hash": "a1f3ce993909"
+    "name_en_hash": "a1f3ce993909",
+    "desc_en": "Human Resource Machine - is a puzzle game for geeks. At each level, your boss gives you a task. Automate its completion by programming an office clerk.",
+    "desc_src": "6db8918966d4",
+    "desc_en_hash": "7c7001034ad7",
+    "desc": "Human Resource Machine - игра-головоломка для гиков. На каждом уровне Ваш начальник даёт Вам задание. Автоматизируйте его выполнение с помощью программирования офисного клерка.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1XJ9nMkHE7ccaiwfqjYcCc-qtSI6iPXSg&export=download&confirm=t"
   },
   "com.TomorrowCorporation.LittleInferno": {
     "name_en": "Little Inferno",
     "name_src": "a2874b9ed99e",
-    "name_en_hash": "a2874b9ed99e"
+    "name_en_hash": "a2874b9ed99e",
+    "desc_en": "Little Inferno - is an original, touching, and witty game that offers an unconventional take on the nature of video games. Its unique gameplay—brimming with surprises and experiments involving fire—becomes all the more engaging the less the player knows about it beforehand.",
+    "desc_src": "67bd9f68c2b8",
+    "desc_en_hash": "a79cfaff2e1a",
+    "desc": "Little Inferno - оригинальная, трогательная и остроумная игра, предлагающая необычный взгляд на природу видеоигр. Её уникальный геймплей, наполненный сюрпризами и экспериментами с огнём, раскрывается тем интереснее, чем меньше предварительных знаний у игрока.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1VbIzhnLv_hcDZS52OOJXuo-w8ZOSFEwn&export=download&confirm=t"
   },
   "com.chairentertainment.birthright": {
     "name_en": "Infinity Blade",
     "name_src": "ee5ec8b1c8d5",
     "name_en_hash": "ee5ec8b1c8d5",
-    "author": "Epic Games"
+    "author": "Epic Games",
+    "desc_en": "Infinity Blade - is a new action RPG developed by Epic Games and ChAIR Entertainment specifically for the iPhone, iPod Touch, and iPad.",
+    "desc_src": "6798a030f3f2",
+    "desc_en_hash": "7060d7fb623d",
+    "desc": "Infinity Blade - новый ролевой экшен, разработанный компаниями Epic Games и ChAIR Entertainment специально для iPhone, iPod Touch, и iPad.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=16DUllHdZ0ZN6empB1j0lgBGehpAPCbza&export=download&confirm=t"
   },
   "com.chairentertainment.IB3": {
-    "name_en": "InfinityBlade3",
-    "name_src": "2331c7a61575",
-    "name_en_hash": "2331c7a61575",
-    "author": "Epic Games"
+    "name_en": "Infinity Blade 3",
+    "name_src": "cdf8247d3cb8",
+    "name_en_hash": "cdf8247d3cb8",
+    "author": "Epic Games",
+    "desc_en": "Infinity Blade 3 – sequel to the legendary arcade game.",
+    "desc_src": "19db50fea91b",
+    "desc_en_hash": "95f87eafde41",
+    "desc": "Infinity Blade 3 - продолжение легендарной аркадной игры.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1aYljhC3D8vLtrZ1DEJtzRx3rS1vOg9h_&export=download&confirm=t"
   },
   "com.chairentertainment.IB2": {
-    "name_en": "InfinityBlade2",
-    "name_src": "f774ece4f4cc",
-    "name_en_hash": "f774ece4f4cc",
-    "author": "Epic Games"
+    "name_en": "Infinity Blade 2",
+    "name_src": "483dda77b1c6",
+    "name_en_hash": "483dda77b1c6",
+    "author": "Epic Games",
+    "desc_en": "Infinity Blade 2 – the sequel to one of the most beautiful and technically advanced games for the iPhone, featuring even more stunning graphics and a host of updates to the game mechanics.",
+    "desc_src": "bd42f18de45c",
+    "desc_en_hash": "fe1aef04296f",
+    "desc": "Infinity Blade 2 - сиквел одной из самых красивых и технологичных игр для iPhone, с еще более красивой графикой и ворохом обновлений в игровой механике.",
+    "debUrl": "https://drive.usercontent.google.com/download?id=1BEnDPz7VGFUqJtt_QQMdACAJEhtpuJUM&export=download&confirm=t"
+  },
+  "com.digitalpoke.360": {
+    "name_en": "360 Browser",
+    "name_src": "9f107839a286",
+    "name_en_hash": "9f107839a286",
+    "desc_en": "360 Web Browser — the app combines a browser, a download manager, and bookmark synchronization with Firefox, allowing you to conveniently save and view web pages, manage file downloads, and synchronize data across devices via cloud storage.",
+    "desc_src": "42ddc0d7ff80",
+    "desc_en_hash": "6ecf661ad4a4",
+    "desc": "360 Web Browser - приложение сочетает браузер, менеджер загрузок и синхронизацию закладок с Firefox, позволяя удобно сохранять и просматривать веб-страницы, управлять загрузками файлов и синхронизировать данные между устройствами через облачное хранилище.",
+    "debUrl": "https://drive.google.com/file/d/1r-fnjPU7t1HZMW_v-Cgs0CngKgw3FHy0/view?usp=drive_link"
+  },
+  "com.ujweng.bluetoothupro": {
+    "name_en": "BluetoothU Pro",
+    "name_src": "347d251e2239",
+    "name_en_hash": "347d251e2239",
+    "desc_en": "Bluetooth-U - is an app for exchanging files and messages via a Bluetooth connection between iOS devices, allowing you to quickly transfer files of any type, send short messages, and keep a communication history with each contact.",
+    "desc_src": "8acc0a1999f7",
+    "desc_en_hash": "303ec56c190b",
+    "desc": "Bluetooth-U — приложение для обмена файлами и сообщениями через Bluetooth-соединение между устройствами iOS, позволяющее быстро передавать файлы любого типа, отправлять короткие сообщения и вести историю общения с каждым контактом.",
+    "debUrl": "https://drive.google.com/file/d/1N5Kh27KTUfmaoE-vBxIoRpYrOpMpilCZ/view?usp=drive_link"
+  },
+  "com.lime.Qube": {
+    "name_en": "Qube",
+    "name_src": "e0a5b04eaddc",
+    "name_en_hash": "e0a5b04eaddc",
+    "desc_en": "Qube - is a torrent client.",
+    "desc_src": "f75be90488ea",
+    "desc_en_hash": "f55915aeef9f",
+    "desc": "Qube - торрент клиент",
+    "debUrl": "https://drive.google.com/file/d/1YbnF_y28ZQ4onTopAHDMayORAtzJc90A/view?usp=drive_link"
+  },
+  "com.eyephoners.fingerbeat": {
+    "name_en": "FingerBeat",
+    "name_src": "96b642d87007",
+    "name_en_hash": "96b642d87007",
+    "author": "The Elionze Group",
+    "desc_en": "FingerBeat - is a sampler and virtual drum machine. You can record sounds via a microphone, assign them to pads, and build a rhythm from them. The recorded fragments can be used as the basis for a new part.",
+    "desc_src": "2fd6cf29c86c",
+    "desc_en_hash": "04f2ea3a4f21",
+    "desc": "FingerBeat - сэмплер и виртуальная драм-машина. Можно записывать звуки через микрофон, назначать их пэдам и собирать из них ритм. Записанные фрагменты можно использовать как основу для новой партии.",
+    "debUrl": "https://drive.google.com/file/d/1nA6PW_wraikGc9PbojLStoTVFdLO3KE6/view?usp=drive_link"
+  },
+  "ru.computershik.trubach": {
+    "name_en": "Trumpeter",
+    "name_src": "e90f6d63df45",
+    "name_en_hash": "cd796461852b",
+    "desc_en": "Trumpeter - is an unofficial RuTube app for iOS that comes with a wide range of features. It includes tabs such as «Home», «Live TV», «Video Games» and more. The app offers access to channels, curated collections, playlists, and TV shows. Users can search for videos, subscribe to channels, receive notifications, and use a dark theme.",
+    "desc_src": "39f97a24ab01",
+    "desc_en_hash": "e53ab86f3240",
+    "desc": "Трубач - неофициальное приложение RuTube для iOS с множеством функций. Поддерживает вкладки «Главная», «ТВ онлайн», «Видеоигры» и другие. Есть каналы, подборки, плейлисты и телепередачи. Можно искать видео, подписываться на каналы, получать уведомления и пользоваться тёмной темой.",
+    "debUrl": "https://drive.google.com/file/d/1uclPcWfCU9aVlA7qpoJ_RKus3m-vCFl7/view?usp=drive_link"
+  },
+  "jp.ne.ibis.ibisPaintX": {
+    "name_en": "ibisPaint X",
+    "name_src": "2e7bff49ab64",
+    "name_en_hash": "2e7bff49ab64",
+    "desc_en": "ibis Paint X - is a popular, feature-rich drawing and design application available for iOS devices. It offers over 105,000 types of brushes, as well as a wide array of materials, fonts, filters, and layer blending modes. The app includes tools for both raster and vector work, features for recording the drawing process, options for symmetry and line stabilization, support for clipping masks, comprehensive layer management, and the ability to export images in various color models.",
+    "desc_src": "a548af20249b",
+    "desc_en_hash": "639ba600fe49",
+    "desc": "ibis Paint X - популярное и многофункциональное приложение для рисования и дизайна, доступное на устройствах iOS. Оно предлагает свыше 105 тысяч видов кистей, материалы, шрифты, фильтры, режимы наложения слоев, инструменты для работы с растрами и векторами, возможность записи процесса рисования, симметрию, разрывы линий, создание клиппинг-маски, управление слоями и экспорт изображений в различных цветовых моделях.",
+    "debUrl": "https://drive.google.com/file/d/1H-YjTx9RD0eBql07TkmJkU94RlBo7ZPC/view?usp=drive_link"
+  },
+  "com.soulmen.dtouch": {
+    "name_en": "Daedalus",
+    "name_src": "dfd3710a56e6",
+    "name_en_hash": "dfd3710a56e6",
+    "author": "The Soulmen",
+    "desc_en": "Daedalus Touch - is a professional text-editing application for Apple devices that features an intuitive interface based on the metaphor of paper stacks and sheets. It dispenses with traditional file structures and folders, opting instead for convenient stacks and sheets that can be manipulated using standard gestures.",
+    "desc_src": "58803f725cc0",
+    "desc_en_hash": "46efac94a002",
+    "desc": "Daedalus Touch - профессиональное приложение для редактирования текста на устройствах Apple, предлагающее интуитивный интерфейс с метафорой бумажных стопок и листов. В нём отсутствуют привычные файловые структуры и папки, вместо этого используются удобные стопки и листы, перемещаемые стандартными жестовыми манипуляциями.",
+    "debUrl": "https://drive.google.com/file/d/1Hvv4A1xi7N3hGZKoSY6f61K8kAT2YC5D/view?usp=drive_link"
+  },
+  "com.dataviz.DocsToGo": {
+    "name_en": "DocsToGo",
+    "name_src": "ca32c80dbeae",
+    "name_en_hash": "ca32c80dbeae",
+    "desc_en": "Docs To Go - is a mobile office suite for iOS that allows you to view, edit, and create Microsoft Office files (Word, Excel, PowerPoint) and view PDF documents.",
+    "desc_src": "6b7180147602",
+    "desc_en_hash": "e08724b1a34b",
+    "desc": "Docs To Go - это мобильный офисный пакет для iOS, который позволяет просматривать, редактировать и создавать файлы Microsoft Office (Word, Excel, PowerPoint) и просматривать PDF-документы.",
+    "debUrl": "https://drive.google.com/file/d/15EOZ7wi1rfCPfETBLgG6iUHs7cf_gtZw/view?usp=drive_link"
+  },
+  "com.apperto.piclabhd": {
+    "name_en": "PicLab HD",
+    "name_src": "3afe5ff15419",
+    "name_en_hash": "3afe5ff15419",
+    "author": "MuseWorks, Inc."
   }
 }
